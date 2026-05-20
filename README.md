@@ -15,10 +15,4 @@ I'm a Software Engineer and nothing ordinary about it 🤘
 [<img src="https://github.com/afiqiqmal/afiqiqmal/blob/main/assets/tryhackme.png?raw=true">](https://tryhackme.com/p/kapalbiru)
 
 
-## Statistics
-  
-![afiqiqmal's GitHub stats](https://github-readme-stats.vercel.app/api?username=afiqiqmal&bg_color=30,e96443,904e95&title_color=fff&text_color=fff)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=afiqiqmal&bg_color=30,e96443,904e95&title_color=fff&text_color=fff&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-[![afiqiqmal's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=afiqiqmal)](https://github.com/anuraghazra/github-readme-stats)
-
  
