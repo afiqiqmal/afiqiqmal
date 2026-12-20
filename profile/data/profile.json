@@ -1,0 +1,37 @@
+{
+  "name": "Hafiq Iqmal",
+  "handle": "afiqiqmal",
+  "headline": "Software Engineer",
+  "tagline": "Laravel packages, Nuxt frontends and Android apps. Nothing ordinary about it.",
+  "location": "Malaysia",
+  "availability": "Open to collaboration",
+  "chips": ["Laravel", "Nuxt.js", "Android", "Security"],
+  "links": {
+    "github": "https://github.com/afiqiqmal",
+    "linkedin": "https://www.linkedin.com/in/hafiq93/",
+    "medium": "https://hafiqiqmal93.medium.com/",
+    "facebook": "https://www.facebook.com/mhias93/",
+    "tryhackme": "https://tryhackme.com/p/kapalbiru"
+  },
+  "mediumFeed": "https://medium.com/feed/@hafiqiqmal93",
+  "now": [
+    "Maintaining Malaysia holiday and prayer-time packages for PHP",
+    "Building Claude Code tooling for white-box security audits",
+    "Laravel 13 + Livewire 4 starter kits with BlatUI"
+  ],
+  "featured": [
+    { "repo": "MalaysiaHoliday", "title": "MalaysiaHoliday", "blurb": "Every public holiday in Malaysia's calendar, by state and year." },
+    { "repo": "claude-security-audit", "title": "claude-security-audit", "blurb": "Claude Code slash command for OWASP Top 10 and NIST white-box audits." },
+    { "repo": "SharedChamber", "title": "SharedChamber", "blurb": "Encrypted Android SharedPreferences backed by Facebook Conceal." },
+    { "repo": "parcel-track", "title": "parcel-track", "blurb": "Track parcels across Malaysian couriers from one PHP package." },
+    { "repo": "Esolat-Malaysia", "title": "Esolat-Malaysia", "blurb": "Prayer times for every Malaysian zone, straight from JAKIM." },
+    { "repo": "approval-laravel", "title": "approval-laravel", "blurb": "Drop-in approval workflows for Eloquent models." }
+  ],
+  "stack": [
+    ["Laravel", "#FF2D20"], ["PHP", "#777BB4"], ["Livewire", "#FB70A9"], ["Nuxt.js", "#00DC82"],
+    ["Vue", "#42B883"], ["JavaScript", "#F7DF1E"], ["TypeScript", "#3178C6"], ["Tailwind", "#38BDF8"],
+    ["Kotlin", "#7F52FF"], ["Java", "#E76F00"], ["Android", "#3DDC84"], ["Rust", "#DEA584"],
+    ["Python", "#3776AB"], ["Shell", "#89E051"], ["MySQL", "#4479A1"], ["PostgreSQL", "#4169E1"],
+    ["Redis", "#DC382D"], ["Docker", "#2496ED"], ["Linux", "#FCC624"], ["Git", "#F05032"]
+  ]
+}

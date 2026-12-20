@@ -1,0 +1,61 @@
+name: Regenerate profile cards
+
+# The bot commit only touches README.md, profile/dist/** and profile/data/stats.json
+# (excluded below), and pushes made with GITHUB_TOKEN never trigger workflows anyway.
+
+on:
+  schedule:
+    - cron: "23 22 * * *" # daily, ~06:23 in Malaysia
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - "profile/**"
+      - ".github/workflows/profile.yml"
+      - "!profile/dist/**"
+      - "!profile/data/stats.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Generate cards
+        working-directory: profile
+        env:
+          # Add a PROFILE_TOKEN secret (classic PAT, read:user) to count private contributions too.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: node src/index.mjs
+
+      - name: Test
+        working-directory: profile
+        run: npm test
+
+      - name: Commit and push if changed
+        run: |
+          git add -A README.md profile/dist profile/data/stats.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile cards"
+          for i in 1 2 3; do
+            git push && exit 0
+            echo "Push failed, rebasing (attempt $i)..."
+            git pull --rebase
+          done
+          git push
