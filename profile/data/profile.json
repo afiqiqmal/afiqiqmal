@@ -1,23 +1,59 @@
 {
   "name": "Hafiq Iqmal",
   "handle": "afiqiqmal",
-  "headline": "Software Engineer",
-  "tagline": "Laravel packages, Nuxt frontends and Android apps. Nothing ordinary about it.",
-  "location": "Malaysia",
-  "availability": "Open to collaboration",
-  "chips": ["Laravel", "Nuxt.js", "Android", "Security"],
+  "headline": "Chief Technology Officer",
+  "tagline": "Code craftsman with a thing for clean architecture and products that actually ship.",
+  "location": "Selangor, Malaysia",
+  "website": "https://hafiq.dev",
+  "email": "hello@hafiq.dev",
+  "availability": "Open to work",
+  "careerStartYear": 2016,
+  "chips": ["CTO @ Bit Extreme Infotech", "Laravel · Cloud · DevSecOps"],
   "links": {
+    "website": "https://hafiq.dev",
+    "linkedin": "https://www.linkedin.com/in/hafiq93",
     "github": "https://github.com/afiqiqmal",
-    "linkedin": "https://www.linkedin.com/in/hafiq93/",
-    "medium": "https://hafiqiqmal93.medium.com/",
-    "facebook": "https://www.facebook.com/mhias93/",
-    "tryhackme": "https://tryhackme.com/p/kapalbiru"
+    "medium": "https://medium.com/@hafiqiqmal93",
+    "x": "https://x.com/hafiqdotcom",
+    "tryhackme": "https://tryhackme.com/p/kapalbiru",
+    "hackerrank": "https://www.hackerrank.com/hafiqiqmal93",
+    "email": "mailto:hello@hafiq.dev"
   },
-  "mediumFeed": "https://medium.com/feed/@hafiqiqmal93",
+  "blog": {
+    "url": "https://hafiq.dev/blog",
+    "feed": "https://hafiq.dev/rss.xml",
+    "note": "400+ articles"
+  },
   "now": [
-    "Maintaining Malaysia holiday and prayer-time packages for PHP",
-    "Building Claude Code tooling for white-box security audits",
-    "Laravel 13 + Livewire 4 starter kits with BlatUI"
+    "Leading engineering, security and cloud across the SkoolBeez ecosystem",
+    "Building SOCWarden: security monitoring with MITRE ATT&CK mapping",
+    "Writing about backend engineering, system design and AI on hafiq.dev"
+  ],
+  "experience": [
+    { "role": "Chief Technology Officer", "org": "Bit Extreme Infotech", "period": "Aug 2026 – now" },
+    { "role": "Lead Back-End Developer / Tech Lead", "org": "Terato Tech", "period": "2021 – 2026" },
+    { "role": "Senior Software Engineer", "org": "Terato Tech", "period": "2020 – 2021" },
+    { "role": "Software Engineer", "org": "Terato Tech", "period": "2017 – 2020" },
+    { "role": "Android Developer", "org": "Terato Tech", "period": "2016 – 2017" }
+  ],
+  "education": [
+    { "degree": "BSc Mathematics & Computer Science", "school": "Universiti Teknologi MARA", "period": "2014 – 2016" },
+    { "degree": "Diploma in Computer Science", "school": "Universiti Teknologi MARA", "period": "2011 – 2013" }
+  ],
+  "certCount": 33,
+  "certs": ["AWS Certified Cloud Practitioner", "Architecting on AWS", "RASA Developer Certification"],
+  "clients": {
+    "headline": "20+ enterprise & government systems",
+    "names": ["Air Selangor", "LTAT MyWira", "MAIWP", "SAMB", "JAKIM", "Farmbyte", "Ranhill SAJ", "MATRADE", "KWAP", "Securities Commission"],
+    "stats": [["20+", "active projects led"], ["80%", "tenders shortlisted top-3"]],
+    "url": "https://hafiq.dev/work"
+  },
+  "products": [
+    { "title": "SOCWarden", "url": "https://socwarden.com", "blurb": "Security event monitoring with real-time threat scoring and MITRE ATT&CK mapping.", "tech": ["Laravel", "Go", "Python"] },
+    { "title": "Envnest", "url": "https://envnest.dev", "blurb": "Terminal-native secrets management: encrypted, versioned .env with push/pull sync.", "tech": ["CLI", "Encryption"] },
+    { "title": "Dokai", "url": "https://dokai.dev", "blurb": "Turns MyKad, passports and licences into clean, validated JSON.", "tech": ["API", "AI"] },
+    { "title": "HauraForm", "url": "https://hauraform.com", "blurb": "Headless form backend as a SaaS, with validation and workflow automation.", "tech": ["SaaS", "API"] },
+    { "title": "Skolmind", "url": "https://skolmind.com", "blurb": "Multi-tenant, white-label school management with offline mobile sync.", "tech": ["SaaS", "Mobile"] }
   ],
   "featured": [
     { "repo": "MalaysiaHoliday", "title": "MalaysiaHoliday", "blurb": "Every public holiday in Malaysia's calendar, by state and year." },
@@ -28,10 +64,12 @@
     { "repo": "approval-laravel", "title": "approval-laravel", "blurb": "Drop-in approval workflows for Eloquent models." }
   ],
   "stack": [
-    ["Laravel", "#FF2D20"], ["PHP", "#777BB4"], ["Livewire", "#FB70A9"], ["Nuxt.js", "#00DC82"],
-    ["Vue", "#42B883"], ["JavaScript", "#F7DF1E"], ["TypeScript", "#3178C6"], ["Tailwind", "#38BDF8"],
-    ["Kotlin", "#7F52FF"], ["Java", "#E76F00"], ["Android", "#3DDC84"], ["Rust", "#DEA584"],
-    ["Python", "#3776AB"], ["Shell", "#89E051"], ["MySQL", "#4479A1"], ["PostgreSQL", "#4169E1"],
-    ["Redis", "#DC382D"], ["Docker", "#2496ED"], ["Linux", "#FCC624"], ["Git", "#F05032"]
+    ["Laravel", "#FF2D20"], ["PHP", "#777BB4"], ["Livewire", "#FB70A9"], ["Go", "#00ADD8"], ["Python", "#3776AB"],
+    ["Next.js", "#9CA3AF"], ["Nuxt.js", "#00DC82"], ["Alpine.js", "#8BC0D0"], ["Tailwind CSS", "#38BDF8"],
+    ["PostgreSQL", "#4169E1"], ["MySQL", "#4479A1"], ["Redis", "#DC382D"], ["MongoDB", "#47A248"],
+    ["AWS", "#FF9900"], ["Alibaba Cloud", "#FF6A00"], ["DigitalOcean", "#0080FF"], ["Laravel Cloud", "#F53003"],
+    ["Cloudflare", "#F38020"], ["Docker", "#2496ED"], ["Kubernetes", "#326CE5"], ["Nginx", "#009639"],
+    ["Linux", "#FCC624"], ["SonarQube", "#4E9BCD"], ["GitHub", "#8B949E"], ["GitLab", "#FC6D26"],
+    ["OAuth / SAML / SSO", "#A78BFA"], ["OpenAI", "#10A37F"], ["Anthropic", "#D97757"]
   ]
 }

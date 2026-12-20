@@ -22,10 +22,10 @@ export function hero(p) {
   for (let i = 0; i < 5; i++) c.add(`<circle cx="740" cy="210" r="${140 + i * 26}" fill="none" stroke="#FFFFFF" stroke-opacity="${0.12 - i * 0.02}"/>`);
   c.add(`<rect x="610" y="282" width="118" height="118" rx="22" fill="${C.blue}" transform="rotate(-16 669 341)"/>`);
   c.add(`<circle cx="745" cy="205" r="112" fill="${C.lime}"/>`);
-  c.add(`<circle cx="905" cy="${H + 5}" r="175" fill="${C.pink}"/>`);
+  c.add(`<circle cx="905" cy="${H + 5}" r="175" fill="${C.orange}"/>`);
   c.add(sparkle(828, H - 128, 30, C.white));
 
-  c.label_(50, 62, `github.com/${p.handle}`, C.lime);
+  c.label_(50, 62, p.website ? host(p.website) : `github.com/${p.handle}`, C.lime);
   c.text(48, 62 + size * 0.95, lines[0], { font: "D", size, fill: C.paper, ls: -2 });
   c.text(48, 62 + size * 1.85, lines[1], { font: "D", size, fill: C.lime, ls: -2 });
 
@@ -37,10 +37,10 @@ export function hero(p) {
   for (const chip of p.chips ?? []) {
     const w = c.pill(x, y, chip, { bg: "#26262B", fg: C.paper, font: "S", size: 13, upper: false, h: 30, stroke: "#3A3A41" });
     x += w + 8;
-    if (x > 520) break;
+    if (x > 560) break;
   }
 
-  const meta = [p.location, `github.com/${p.handle}`, p.links?.medium && host(p.links.medium)].filter(Boolean).join("  •  ");
+  const meta = [p.location, p.website ? host(p.website) : `github.com/${p.handle}`, p.email].filter(Boolean).join("  •  ");
   c.text(50, H - 36, meta, { font: "M", size: 12, fill: "#CFCFD4", ls: 0.6 });
 
   if (p.availability) {
@@ -238,9 +238,9 @@ export function header(slug, title, note) {
 }
 const mode = (m) => (m === MODES.dark ? C.ink : C.paper);
 
-export function project(f, repo, i) {
-  return both(`project-${slugify(f.repo)}`, (m) => {
-    const W = 300, H = 236, c = new Card(W, H, `${f.title}: ${f.blurb}`);
+export function project(f, repo, i, W = 300) {
+  return both(`project-${slugify(f.repo ?? f.title)}`, (m) => {
+    const H = 236, c = new Card(W, H, `${f.title}: ${f.blurb}`);
     const accent = ACCENTS[i % ACCENTS.length];
     c.add(`<circle cx="${W - 30}" cy="30" r="64" fill="${accent}" fill-opacity="${m === MODES.dark ? 0.16 : 0.28}"/>`);
     c.add(`<rect x="26" y="26" width="44" height="44" rx="12" fill="${accent}"/>`);
@@ -251,8 +251,11 @@ export function project(f, repo, i) {
     if (repo?.language) {
       c.add(`<circle cx="31" cy="${H - 29}" r="5" fill="${repo.color || LANG_COLORS[repo.language] || "#999"}"/>`);
       c.text(42, H - 25, repo.language, { font: "M", size: 11, fill: m.muted });
+    } else if (f.tech?.length) {
+      c.text(26, H - 25, f.tech.join(" · "), { font: "M", size: 11, fill: m.muted });
     }
     if (repo) c.text(W - 26, H - 25, `★ ${fmt(repo.stars)}`, { font: "M", size: 11, fill: m.fg, anchor: "end" });
+    else if (f.url) c.text(W - 26, H - 25, `${host(f.url)} ↗`, { font: "M", size: 11, fill: m.fg, anchor: "end" });
     return c.render({ bg: m.bg, stroke: m.stroke });
   });
 }
@@ -277,7 +280,7 @@ export function post(pst, i) {
   return both(`post-${slugify(pst.title).slice(0, 44)}`, (m) => {
     const W = 450, H = 156, c = new Card(W, H, pst.title);
     c.add(`<circle cx="${W - 34}" cy="34" r="8" fill="${ACCENTS[i % ACCENTS.length]}"/>`);
-    c.label_(28, 42, `Medium · ${new Date(pst.date).toLocaleDateString("en-US", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })}`, m.muted, { size: 10 });
+    c.label_(28, 42, `${host(pst.url).split("/")[0]} · ${new Date(pst.date).toLocaleDateString("en-US", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })}`, m.muted, { size: 10 });
     wrap(pst.title, 18, "D", W - 60, 2).forEach((l, k) => c.text(28, 76 + k * 24, l, { font: "D", size: 18, fill: m.fg, ls: -0.2 }));
     let x = 28;
     for (const t of pst.tags ?? []) {
@@ -314,34 +317,39 @@ export function stack(p) {
 
 const SOCIAL = {
   github: ["GitHub", C.ink, C.paper, "GH"],
+  x: ["X", "#000000", C.white, "X"],
+  hackerrank: ["HackerRank", "#00EA64", C.ink, "HR"],
+  email: ["Email", C.orange, C.ink, "@"],
   linkedin: ["LinkedIn", "#0A66C2", C.white, "in"],
   medium: ["Medium", "#000000", C.white, "M"],
   facebook: ["Facebook", "#1877F2", C.white, "f"],
   tryhackme: ["TryHackMe", "#C11111", C.white, "THM"],
-  website: ["Website", C.lime, C.ink, "↗"],
+  website: ["hafiq.dev", C.lime, C.ink, "↗"],
 };
 
 export function social(key, url) {
   const [label, bg, fg, glyph] = SOCIAL[key];
   return both(`social-${key}`, (m) => {
     const W = 225, H = 84, c = new Card(W, H, label);
-    const ibg = key === "github" && m === MODES.dark ? C.paper : bg, ifg = key === "github" && m === MODES.dark ? C.ink : fg;
+    const inv = (key === "github" || key === "x" || key === "medium") && m === MODES.dark;
+    const ibg = inv ? C.paper : bg, ifg = inv ? C.ink : fg;
     c.add(`<circle cx="44" cy="${H / 2}" r="22" fill="${ibg}"/>`);
     c.text(44, H / 2 + (glyph.length > 2 ? 4 : 6), glyph, { font: "D", size: glyph.length > 2 ? 11 : 17, fill: ifg, anchor: "middle" });
     c.text(78, H / 2 - 2, label, { font: "S", size: 15, fill: m.fg });
-    c.text(78, H / 2 + 16, fit(host(url).replace(/^[^/]+\//, "") || host(url), 10, "M", W - 100), { font: "M", size: 10, fill: m.muted });
+    c.text(78, H / 2 + 16, fit(url.startsWith("mailto:") ? url.slice(7) : host(url).replace(/^[^/]+\//, "").replace(/^@/, "") || host(url), 10, "M", W - 100), { font: "M", size: 10, fill: m.muted });
     return c.render({ bg: m.bg, stroke: m.stroke, radius: 36 });
   });
 }
 
 export function footer(p) {
-  const W = 900, H = 210, c = new Card(W, H, "Let's build something together");
-  c.add(`<circle cx="790" cy="190" r="120" fill="${C.ink}" fill-opacity=".08"/>`);
+  const W = 900, H = 250, c = new Card(W, H, "Let's build something together");
+  c.add(`<circle cx="790" cy="230" r="120" fill="${C.ink}" fill-opacity=".08"/>`);
   c.add(sparkle(800, 92, 34, C.ink));
   c.add(sparkle(744, 140, 14, C.ink));
   c.label_(42, 56, `${p.name} · ${p.location}`, C.ink);
   c.text(38, 124, "Let's build something", { font: "D", size: 52, fill: C.ink, ls: -2 });
   c.text(38, 178, "together.", { font: "D", size: 52, fill: C.ink, ls: -2 });
+  c.text(42, 214, "Always up for a freelance build, a tricky problem, or a good collaboration.", { font: "S", size: 15, fill: C.ink });
   return { footer: c.render({ bg: C.lime }) };
 }
 
@@ -354,3 +362,80 @@ export function cta(key, label, bg, fg) {
 }
 
 export const slugify = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+// ── Career cards ─────────────────────────────────────────────────────────────
+export function experience(p) {
+  return both("experience", (m) => {
+    const items = p.experience ?? [], W = 450, H = 520;
+    const years = new Date().getUTCFullYear() - (p.careerStartYear ?? new Date().getUTCFullYear());
+    const c = new Card(W, H, `Experience: ${items[0]?.role ?? ""} at ${items[0]?.org ?? ""}`);
+    c.label_(34, 52, "Experience", m.muted);
+    c.text(30, 124, `${years}`, { font: "D", size: 72, fill: m.fg, ls: -3 });
+    const nx = 30 + width(String(years), 72, "D", -3) + 14;
+    c.text(nx, 100, "years", { font: "D", size: 24, fill: m.fg });
+    c.text(nx, 124, "shipping software", { font: "S", size: 15, fill: m.muted });
+    const top = 168, step = 66;
+    c.add(`<line x1="44" y1="${top + 6}" x2="44" y2="${top + (items.length - 1) * step + 6}" stroke="${m.line}" stroke-width="2"/>`);
+    items.forEach((e, i) => {
+      const y = top + i * step;
+      c.add(`<circle cx="44" cy="${y + 6}" r="${i === 0 ? 8 : 5}" fill="${i === 0 ? C.orange : m.bg}" stroke="${i === 0 ? C.orange : m.muted}" stroke-width="2"/>`);
+      c.text(66, y + 12, fit(e.role, 15, "S", W - 100), { font: "S", size: 15, fill: m.fg });
+      c.text(66, y + 32, `${e.org}  ·  ${e.period}`, { font: "M", size: 10, fill: m.muted });
+    });
+    return c.render({ bg: m.bg, stroke: m.stroke });
+  });
+}
+
+export function education(p) {
+  return both("education", (m) => {
+    const W = 450, H = 520, c = new Card(W, H, `Education and ${p.certCount ?? 0} certifications`);
+    c.label_(34, 52, "Education & certifications", m.muted);
+    let y = 96;
+    for (const e of p.education ?? []) {
+      c.text(34, y, fit(e.degree, 16, "S", W - 68), { font: "S", size: 16, fill: m.fg });
+      c.text(34, y + 22, `${e.school}  ·  ${e.period}`, { font: "M", size: 10, fill: m.muted });
+      y += 62;
+    }
+    c.add(`<rect x="24" y="${y - 10}" width="${W - 48}" height="${H - y - 18}" rx="20" fill="${C.lime}"/>`);
+    c.text(42, y + 64, String(p.certCount ?? "—"), { font: "D", size: 72, fill: C.ink, ls: -3 });
+    const nx = 42 + width(String(p.certCount ?? "—"), 72, "D", -3) + 14;
+    c.text(nx, y + 40, "certifications", { font: "D", size: 22, fill: C.ink });
+    c.text(nx, y + 62, "cloud, security, AI, leadership", { font: "S", size: 13, fill: C.ink });
+    (p.certs ?? []).slice(0, 3).forEach((t, i) => {
+      const cy = y + 100 + i * 40;
+      c.add(`<rect x="40" y="${cy}" width="${W - 80}" height="32" rx="16" fill="${C.ink}"/>`);
+      c.add(sparkle(60, cy + 16, 7, C.lime));
+      c.text(76, cy + 21, fit(t, 13, "S", W - 140), { font: "S", size: 13, fill: C.paper });
+    });
+    return c.render({ bg: m.bg, stroke: m.stroke });
+  });
+}
+
+export function clients(p) {
+  const k = p.clients ?? {}, W = 900;
+  const names = k.names ?? [];
+  // lay out client pills first to size the card
+  const rows = [[]]; let x = 40;
+  for (const n of names) {
+    const w = width(n, 14, "S") + 32;
+    if (x + w > 560) { rows.push([]); x = 40; }
+    rows.at(-1).push([n, x, w]); x += w + 8;
+  }
+  const H = Math.max(270, 150 + rows.length * 42 + 30);
+  const c = new Card(W, H, `${k.headline}: ${names.join(", ")}`);
+  c.add(`<circle cx="${W - 60}" cy="${H - 20}" r="150" fill="${C.ink}" fill-opacity=".08"/>`);
+  c.label_(40, 52, "Delivered for", C.ink);
+  c.text(38, 102, k.headline ?? "", { font: "D", size: 34, fill: C.ink, ls: -1 });
+  rows.forEach((row, ri) => row.forEach(([n, px, w]) => {
+    const y = 130 + ri * 42;
+    c.add(`<rect x="${r(px)}" y="${y}" width="${r(w)}" height="32" rx="16" fill="${C.ink}" fill-opacity=".9"/>`);
+    c.text(px + 16, y + 21, n, { font: "S", size: 14, fill: C.paper });
+  }));
+  (k.stats ?? []).forEach(([v, label], i) => {
+    const sx = 590, sy = 126 + i * 76;
+    c.text(sx, sy + 40, v, { font: "D", size: 52, fill: C.ink, ls: -2 });
+    const lx = sx + width(v, 52, "D", -2) + 12;
+    wrap(label, 14, "S", W - 44 - lx, 2).forEach((l, k) => c.text(lx, sy + 22 + k * 18, l, { font: "S", size: 14, fill: C.ink }));
+  });
+  return { clients: c.render({ bg: C.teal }) };
+}

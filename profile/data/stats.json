@@ -686,5 +686,30 @@
    "languages": []
   }
  ],
- "posts": []
+ "posts": [
+  {
+   "title": "How I Install FFmpeg on Laravel Cloud",
+   "url": "https://hafiq.dev/blog/how-i-install-ffmpeg-on-laravel-cloud-bc9ab27d1d95",
+   "date": "2026-11-29",
+   "tags": []
+  },
+  {
+   "title": "100 System Design Terms You Should Be Able to Explain in an Interview",
+   "url": "https://hafiq.dev/blog/100-system-design-terms-you-should-be-able-to-explain-in-an-interview-9467067985a8",
+   "date": "2026-11-19",
+   "tags": []
+  },
+  {
+   "title": "When AI Writes Code, What Keeps Developers Employed?",
+   "url": "https://hafiq.dev/blog/when-ai-writes-code-what-keeps-developers-employed-e7a167401e3b",
+   "date": "2026-11-18",
+   "tags": []
+  },
+  {
+   "title": "You Don\u2019t Need to Know a Programming Language. Prove Me Wrong.",
+   "url": "https://hafiq.dev/blog/you-dont-need-to-know-a-programming-language-prove-me-wrong-f03f4c835a5b",
+   "date": "2026-11-17",
+   "tags": []
+  }
+ ]
 }

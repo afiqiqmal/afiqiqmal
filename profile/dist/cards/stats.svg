@@ -8,10 +8,10 @@
 <circle cx="400" cy="60" r="94" fill="none" stroke="#FFFFFF" stroke-opacity=".14"/>
 <circle cx="400" cy="60" r="116" fill="none" stroke="#FFFFFF" stroke-opacity=".14"/>
 <text x="34" y="52" class="M" font-size="11" fill="#E9E4FF" letter-spacing="1.4">GITHUB · SINCE —</text>
-<text x="30" y="138" class="D" font-size="92" fill="#F5F4EF" letter-spacing="-3">—</text>
-<text x="34" y="176" class="S" font-size="21" fill="#F5F4EF">contributions, all time</text>
+<text x="30" y="138" class="D" font-size="92" fill="#F5F5F0" letter-spacing="-3">—</text>
+<text x="34" y="176" class="S" font-size="21" fill="#F5F5F0">contributions, all time</text>
 <text x="34" y="202" class="M" font-size="12" fill="#D8D0FF" letter-spacing="0.4">counting the last 12 months…</text>
-<path d="M380 180 Q383.6 196.4 400 200 Q383.6 203.6 380 220 Q376.4 203.6 360 200 Q376.4 196.4 380 180Z" fill="#CDF564"/>
+<path d="M380 180 Q383.6 196.4 400 200 Q383.6 203.6 380 220 Q376.4 203.6 360 200 Q376.4 196.4 380 180Z" fill="#C5FF41"/>
 <rect x="34" y="292" width="24" height="8" rx="5" fill="#FFFFFF" fill-opacity="0.22"/>
 <text x="46" y="320" class="M" font-size="9" fill="#D8D0FF" text-anchor="middle">J</text>
 <rect x="66.5" y="292" width="24" height="8" rx="5" fill="#FFFFFF" fill-opacity="0.22"/>
@@ -38,22 +38,22 @@
 <text x="404" y="320" class="M" font-size="9" fill="#D8D0FF" text-anchor="middle">D</text>
 <rect x="24" y="340" width="122" height="82" rx="14" fill="#FFFFFF" fill-opacity=".1"/>
 <text x="38" y="366" class="M" font-size="9" fill="#D8D0FF" letter-spacing="1">COMMITS</text>
-<text x="37" y="404" class="D" font-size="30" fill="#F5F4EF" letter-spacing="-1">—</text>
+<text x="37" y="404" class="D" font-size="30" fill="#F5F5F0" letter-spacing="-1">—</text>
 <rect x="153" y="340" width="122" height="82" rx="14" fill="#FFFFFF" fill-opacity=".1"/>
 <text x="167" y="366" class="M" font-size="9" fill="#D8D0FF" letter-spacing="1">PULL REQUESTS</text>
-<text x="166" y="404" class="D" font-size="30" fill="#F5F4EF" letter-spacing="-1">—</text>
+<text x="166" y="404" class="D" font-size="30" fill="#F5F5F0" letter-spacing="-1">—</text>
 <rect x="282" y="340" width="122" height="82" rx="14" fill="#FFFFFF" fill-opacity=".1"/>
 <text x="296" y="366" class="M" font-size="9" fill="#D8D0FF" letter-spacing="1">CODE REVIEWS</text>
-<text x="295" y="404" class="D" font-size="30" fill="#F5F4EF" letter-spacing="-1">—</text>
+<text x="295" y="404" class="D" font-size="30" fill="#F5F5F0" letter-spacing="-1">—</text>
 <rect x="24" y="430" width="122" height="82" rx="14" fill="#FFFFFF" fill-opacity=".1"/>
 <text x="38" y="456" class="M" font-size="9" fill="#D8D0FF" letter-spacing="1">ISSUES</text>
-<text x="37" y="494" class="D" font-size="30" fill="#F5F4EF" letter-spacing="-1">—</text>
+<text x="37" y="494" class="D" font-size="30" fill="#F5F5F0" letter-spacing="-1">—</text>
 <rect x="153" y="430" width="122" height="82" rx="14" fill="#FFFFFF" fill-opacity=".1"/>
 <text x="167" y="456" class="M" font-size="9" fill="#D8D0FF" letter-spacing="1">STARS EARNED</text>
-<text x="166" y="494" class="D" font-size="30" fill="#F5F4EF" letter-spacing="-1">312</text>
+<text x="166" y="494" class="D" font-size="30" fill="#F5F5F0" letter-spacing="-1">312</text>
 <rect x="282" y="430" width="122" height="82" rx="14" fill="#FFFFFF" fill-opacity=".1"/>
 <text x="296" y="456" class="M" font-size="9" fill="#D8D0FF" letter-spacing="1">FOLLOWERS</text>
-<text x="295" y="494" class="D" font-size="30" fill="#F5F4EF" letter-spacing="-1">—</text>
+<text x="295" y="494" class="D" font-size="30" fill="#F5F5F0" letter-spacing="-1">—</text>
 </g>
 
 </svg>

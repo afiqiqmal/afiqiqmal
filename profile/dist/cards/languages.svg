@@ -4,8 +4,8 @@
 <defs><clipPath id="clip2"><rect x="6" y="6" width="888" height="238" rx="28"/></clipPath><clipPath id="bar1"><rect x="40" y="130" width="820" height="22" rx="11"/></clipPath></defs>
 <g clip-path="url(#clip2)"><rect x="6" y="6" width="888" height="238" fill="#6E3BFF"/>
 <text x="40" y="50" class="M" font-size="11" fill="#E6DEFF" letter-spacing="1.4">LANGUAGES · BY CODE SIZE ACROSS 52 PUBLIC REPOS</text>
-<text x="38" y="104" class="D" font-size="44" fill="#F5F4EF" letter-spacing="-1">Mostly PHP.</text>
-<text x="860" y="104" class="D" font-size="44" fill="#CDF564" letter-spacing="-1" text-anchor="end">26%</text>
+<text x="38" y="104" class="D" font-size="44" fill="#F5F5F0" letter-spacing="-1">Mostly PHP.</text>
+<text x="860" y="104" class="D" font-size="44" fill="#C5FF41" letter-spacing="-1" text-anchor="end">26%</text>
 <rect x="40" y="130" width="820" height="22" rx="11" fill="#FFFFFF" fill-opacity=".15"/>
 <g clip-path="url(#bar1)">
 <rect x="40" y="130" width="210.3" height="22" fill="#777BB4"/>
@@ -17,19 +17,19 @@
 <rect x="688.4" y="130" width="172.1" height="22" fill="#8B8B94"/>
 </g>
 <circle cx="46" cy="187" r="6" fill="#777BB4" stroke="#FFFFFF" stroke-opacity=".5"/>
-<text x="58" y="192" class="S" font-size="13" fill="#F5F4EF">PHP 26%</text>
+<text x="58" y="192" class="S" font-size="13" fill="#F5F5F0">PHP 26%</text>
 <circle cx="134.834" cy="187" r="6" fill="#F7DF1E" stroke="#FFFFFF" stroke-opacity=".5"/>
-<text x="146.8" y="192" class="S" font-size="13" fill="#F5F4EF">JavaScript 21%</text>
+<text x="146.8" y="192" class="S" font-size="13" fill="#F5F5F0">JavaScript 21%</text>
 <circle cx="265.2264" cy="187" r="6" fill="#E76F00" stroke="#FFFFFF" stroke-opacity=".5"/>
-<text x="277.2" y="192" class="S" font-size="13" fill="#F5F4EF">Java 14%</text>
+<text x="277.2" y="192" class="S" font-size="13" fill="#F5F5F0">Java 14%</text>
 <circle cx="355.07050000000004" cy="187" r="6" fill="#89E051" stroke="#FFFFFF" stroke-opacity=".5"/>
-<text x="367.1" y="192" class="S" font-size="13" fill="#F5F4EF">Shell 7%</text>
+<text x="367.1" y="192" class="S" font-size="13" fill="#F5F5F0">Shell 7%</text>
 <circle cx="441.30710000000005" cy="187" r="6" fill="#DEA584" stroke="#FFFFFF" stroke-opacity=".5"/>
-<text x="453.3" y="192" class="S" font-size="13" fill="#F5F4EF">Rust 7%</text>
+<text x="453.3" y="192" class="S" font-size="13" fill="#F5F5F0">Rust 7%</text>
 <circle cx="527.5437000000001" cy="187" r="6" fill="#A97BFF" stroke="#FFFFFF" stroke-opacity=".5"/>
-<text x="539.5" y="192" class="S" font-size="13" fill="#F5F4EF">Kotlin 5%</text>
+<text x="539.5" y="192" class="S" font-size="13" fill="#F5F5F0">Kotlin 5%</text>
 <circle cx="620.9953" cy="187" r="6" fill="#8B8B94" stroke="#FFFFFF" stroke-opacity=".5"/>
-<text x="633" y="192" class="S" font-size="13" fill="#F5F4EF">Other 21%</text>
+<text x="633" y="192" class="S" font-size="13" fill="#F5F5F0">Other 21%</text>
 </g>
 
 </svg>

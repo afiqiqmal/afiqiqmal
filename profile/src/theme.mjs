@@ -1,22 +1,22 @@
 // Palette. "Loud" cards keep one colour in both GitHub themes; neutral cards
 // ship a -light and a -dark variant chosen with <picture>.
 export const C = {
-  ink: "#121212",
+  ink: "#151312",
   ink2: "#1C1C1E",
-  paper: "#F5F4EF",
+  paper: "#F5F5F0",
   white: "#FFFFFF",
-  lime: "#CDF564",
+  lime: "#C5FF41",
   blue: "#4100F5",
   violet: "#6E3BFF",
-  orange: "#FF6A3D",
+  orange: "#F46C38",
   pink: "#F27BA6",
   teal: "#2DD4BF",
   yellow: "#FFD23F",
 };
 
 export const MODES = {
-  light: { bg: C.paper, fg: "#18181B", muted: "#6B6B73", line: "#E2E0D8", chip: "#FFFFFF", accent: C.blue, stroke: "#E7E5DD" },
-  dark: { bg: "#17181C", fg: "#F2F1EC", muted: "#9A9AA3", line: "#2A2B31", chip: "#222329", accent: C.lime, stroke: "#26272D" },
+  light: { bg: C.paper, fg: "#151312", muted: "#7A7060", line: "#E0E0D0", chip: "#FFFFFF", accent: "#F46C38", stroke: "#E0E0D0" },
+  dark: { bg: "#1E1C1A", fg: "#F0EDE8", muted: "#A39B8F", line: "#2E2B28", chip: "#252220", accent: C.lime, stroke: "#2E2B28" },
 };
 
 // Accent rotation for project and repo tiles.

@@ -81,8 +81,10 @@ export async function collect(login, token) {
   };
 }
 
-/** Latest posts from a Medium RSS feed; best effort, never throws. */
-export async function mediumPosts(feed, limit = 4) {
+const decode = (t) => t.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+
+/** Latest posts from an RSS feed; best effort, never throws. */
+export async function feedPosts(feed, limit = 4) {
   if (!feed) return [];
   try {
     const res = await fetch(feed, { headers: { "User-Agent": "profile-cards" } });
@@ -94,10 +96,10 @@ export async function mediumPosts(feed, limit = 4) {
       return m ? m[1].trim() : "";
     };
     return items.map(([, s]) => ({
-      title: pick(s, "title").replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"'),
+      title: decode(pick(s, "title")),
       url: pick(s, "link").split("?")[0],
       date: new Date(pick(s, "pubDate")).toISOString().slice(0, 10),
-      tags: [...s.matchAll(/<category><!\[CDATA\[(.*?)\]\]><\/category>/g)].map((m) => m[1]).slice(0, 3),
+      tags: [...s.matchAll(/<category>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?<\/category>/g)].map((m) => decode(m[1])).slice(0, 3),
     })).filter((p) => p.title && p.url);
   } catch {
     return [];
