@@ -1,14 +1,17 @@
 {
   "name": "Hafiq Iqmal",
   "handle": "afiqiqmal",
-  "headline": "Chief Technology Officer",
+  "headline": "Software Engineer",
   "tagline": "Code craftsman with a thing for clean architecture and products that actually ship.",
   "location": "Selangor, Malaysia",
   "website": "https://hafiq.dev",
   "email": "hello@hafiq.dev",
   "availability": "Open to work",
   "careerStartYear": 2016,
-  "chips": ["CTO @ Bit Extreme Infotech", "Laravel · Cloud · DevSecOps"],
+  "chips": [
+    "CTO @ Bit Extreme Infotech",
+    "Laravel · Cloud · DevSecOps"
+  ],
   "links": {
     "website": "https://hafiq.dev",
     "linkedin": "https://www.linkedin.com/in/hafiq93",
@@ -26,50 +29,298 @@
   },
   "now": [
     "Leading engineering, security and cloud across the SkoolBeez ecosystem",
-    "Building SOCWarden: security monitoring with MITRE ATT&CK mapping",
+    "Revamping SkoolBeez Prime: five school apps consolidated into one platform",
     "Writing about backend engineering, system design and AI on hafiq.dev"
   ],
   "experience": [
-    { "role": "Chief Technology Officer", "org": "Bit Extreme Infotech", "period": "Aug 2026 – now" },
-    { "role": "Lead Back-End Developer / Tech Lead", "org": "Terato Tech", "period": "2021 – 2026" },
-    { "role": "Senior Software Engineer", "org": "Terato Tech", "period": "2020 – 2021" },
-    { "role": "Software Engineer", "org": "Terato Tech", "period": "2017 – 2020" },
-    { "role": "Android Developer", "org": "Terato Tech", "period": "2016 – 2017" }
+    {
+      "role": "Chief Technology Officer",
+      "org": "Bit Extreme Infotech",
+      "period": "Aug 2026 – now"
+    },
+    {
+      "role": "Lead Back-End Developer / Tech Lead",
+      "org": "Terato Tech",
+      "period": "2021 – 2026"
+    },
+    {
+      "role": "Senior Software Engineer",
+      "org": "Terato Tech",
+      "period": "2020 – 2021"
+    },
+    {
+      "role": "Software Engineer",
+      "org": "Terato Tech",
+      "period": "2017 – 2020"
+    },
+    {
+      "role": "Android Developer",
+      "org": "Terato Tech",
+      "period": "2016 – 2017"
+    }
   ],
   "education": [
-    { "degree": "BSc Mathematics & Computer Science", "school": "Universiti Teknologi MARA", "period": "2014 – 2016" },
-    { "degree": "Diploma in Computer Science", "school": "Universiti Teknologi MARA", "period": "2011 – 2013" }
+    {
+      "degree": "BSc Mathematics & Computer Science",
+      "school": "Universiti Teknologi MARA",
+      "period": "2014 – 2016"
+    },
+    {
+      "degree": "Diploma in Computer Science",
+      "school": "Universiti Teknologi MARA",
+      "period": "2011 – 2013"
+    }
   ],
   "certCount": 33,
-  "certs": ["AWS Certified Cloud Practitioner", "Architecting on AWS", "RASA Developer Certification"],
+  "certs": [
+    "AWS Certified Cloud Practitioner",
+    "Architecting on AWS",
+    "RASA Developer Certification"
+  ],
   "clients": {
     "headline": "20+ enterprise & government systems",
-    "names": ["Air Selangor", "LTAT MyWira", "MAIWP", "SAMB", "JAKIM", "Farmbyte", "Ranhill SAJ", "MATRADE", "KWAP", "Securities Commission"],
-    "stats": [["20+", "active projects led"], ["80%", "tenders shortlisted top-3"]],
+    "names": [
+      "Air Selangor",
+      "LTAT MyWira",
+      "MAIWP",
+      "SAMB",
+      "JAKIM",
+      "Farmbyte",
+      "Ranhill SAJ",
+      "MATRADE",
+      "KWAP",
+      "Securities Commission"
+    ],
+    "stats": [
+      [
+        "20+",
+        "active projects led"
+      ],
+      [
+        "80%",
+        "tenders shortlisted top-3"
+      ]
+    ],
     "url": "https://hafiq.dev/work"
   },
-  "products": [
-    { "title": "SOCWarden", "url": "https://socwarden.com", "blurb": "Security event monitoring with real-time threat scoring and MITRE ATT&CK mapping.", "tech": ["Laravel", "Go", "Python"] },
-    { "title": "Envnest", "url": "https://envnest.dev", "blurb": "Terminal-native secrets management: encrypted, versioned .env with push/pull sync.", "tech": ["CLI", "Encryption"] },
-    { "title": "Dokai", "url": "https://dokai.dev", "blurb": "Turns MyKad, passports and licences into clean, validated JSON.", "tech": ["API", "AI"] },
-    { "title": "HauraForm", "url": "https://hauraform.com", "blurb": "Headless form backend as a SaaS, with validation and workflow automation.", "tech": ["SaaS", "API"] },
-    { "title": "Skolmind", "url": "https://skolmind.com", "blurb": "Multi-tenant, white-label school management with offline mobile sync.", "tech": ["SaaS", "Mobile"] }
-  ],
   "featured": [
-    { "repo": "MalaysiaHoliday", "title": "MalaysiaHoliday", "blurb": "Every public holiday in Malaysia's calendar, by state and year." },
-    { "repo": "claude-security-audit", "title": "claude-security-audit", "blurb": "Claude Code slash command for OWASP Top 10 and NIST white-box audits." },
-    { "repo": "SharedChamber", "title": "SharedChamber", "blurb": "Encrypted Android SharedPreferences backed by Facebook Conceal." },
-    { "repo": "parcel-track", "title": "parcel-track", "blurb": "Track parcels across Malaysian couriers from one PHP package." },
-    { "repo": "Esolat-Malaysia", "title": "Esolat-Malaysia", "blurb": "Prayer times for every Malaysian zone, straight from JAKIM." },
-    { "repo": "approval-laravel", "title": "approval-laravel", "blurb": "Drop-in approval workflows for Eloquent models." }
+    {
+      "repo": "MalaysiaHoliday",
+      "title": "MalaysiaHoliday",
+      "blurb": "Every public holiday in Malaysia's calendar, by state and year."
+    },
+    {
+      "repo": "claude-security-audit",
+      "title": "claude-security-audit",
+      "blurb": "Claude Code slash command for OWASP Top 10 and NIST white-box audits."
+    },
+    {
+      "repo": "SharedChamber",
+      "title": "SharedChamber",
+      "blurb": "Encrypted Android SharedPreferences backed by Facebook Conceal."
+    },
+    {
+      "repo": "parcel-track",
+      "title": "parcel-track",
+      "blurb": "Track parcels across Malaysian couriers from one PHP package."
+    },
+    {
+      "repo": "Esolat-Malaysia",
+      "title": "Esolat-Malaysia",
+      "blurb": "Prayer times for every Malaysian zone, straight from JAKIM."
+    },
+    {
+      "repo": "approval-laravel",
+      "title": "approval-laravel",
+      "blurb": "Drop-in approval workflows for Eloquent models."
+    }
   ],
   "stack": [
-    ["Laravel", "#FF2D20"], ["PHP", "#777BB4"], ["Livewire", "#FB70A9"], ["Go", "#00ADD8"], ["Python", "#3776AB"],
-    ["Next.js", "#9CA3AF"], ["Nuxt.js", "#00DC82"], ["Alpine.js", "#8BC0D0"], ["Tailwind CSS", "#38BDF8"],
-    ["PostgreSQL", "#4169E1"], ["MySQL", "#4479A1"], ["Redis", "#DC382D"], ["MongoDB", "#47A248"],
-    ["AWS", "#FF9900"], ["Alibaba Cloud", "#FF6A00"], ["DigitalOcean", "#0080FF"], ["Laravel Cloud", "#F53003"],
-    ["Cloudflare", "#F38020"], ["Docker", "#2496ED"], ["Kubernetes", "#326CE5"], ["Nginx", "#009639"],
-    ["Linux", "#FCC624"], ["SonarQube", "#4E9BCD"], ["GitHub", "#8B949E"], ["GitLab", "#FC6D26"],
-    ["OAuth / SAML / SSO", "#A78BFA"], ["OpenAI", "#10A37F"], ["Anthropic", "#D97757"]
+    [
+      "Laravel",
+      "#FF2D20"
+    ],
+    [
+      "PHP",
+      "#777BB4"
+    ],
+    [
+      "Livewire",
+      "#FB70A9"
+    ],
+    [
+      "Go",
+      "#00ADD8"
+    ],
+    [
+      "Python",
+      "#3776AB"
+    ],
+    [
+      "Next.js",
+      "#9CA3AF"
+    ],
+    [
+      "Nuxt.js",
+      "#00DC82"
+    ],
+    [
+      "Alpine.js",
+      "#8BC0D0"
+    ],
+    [
+      "Tailwind CSS",
+      "#38BDF8"
+    ],
+    [
+      "PostgreSQL",
+      "#4169E1"
+    ],
+    [
+      "MySQL",
+      "#4479A1"
+    ],
+    [
+      "Redis",
+      "#DC382D"
+    ],
+    [
+      "MongoDB",
+      "#47A248"
+    ],
+    [
+      "AWS",
+      "#FF9900"
+    ],
+    [
+      "Alibaba Cloud",
+      "#FF6A00"
+    ],
+    [
+      "DigitalOcean",
+      "#0080FF"
+    ],
+    [
+      "Laravel Cloud",
+      "#F53003"
+    ],
+    [
+      "Cloudflare",
+      "#F38020"
+    ],
+    [
+      "Docker",
+      "#2496ED"
+    ],
+    [
+      "Kubernetes",
+      "#326CE5"
+    ],
+    [
+      "Nginx",
+      "#009639"
+    ],
+    [
+      "Linux",
+      "#FCC624"
+    ],
+    [
+      "SonarQube",
+      "#4E9BCD"
+    ],
+    [
+      "GitHub",
+      "#8B949E"
+    ],
+    [
+      "GitLab",
+      "#FC6D26"
+    ],
+    [
+      "OAuth / SAML / SSO",
+      "#A78BFA"
+    ],
+    [
+      "OpenAI",
+      "#10A37F"
+    ],
+    [
+      "Anthropic",
+      "#D97757"
+    ]
+  ],
+  "latestProjects": [
+    {
+      "title": "SkoolBeez Prime V2",
+      "url": "https://hafiq.dev/projects/skoolbeez-prime-v2",
+      "blurb": "Five apps for Malaysian government schools consolidated into one Laravel platform with single sign-in.",
+      "tech": [
+        "Laravel",
+        "Livewire",
+        "Octane"
+      ],
+      "client": "SkoolBeez",
+      "period": "Sep 2026"
+    },
+    {
+      "title": "HR Sphere",
+      "url": "https://hafiq.dev/projects/hr-sphere",
+      "blurb": "Multi-tenant HR operations platform with tenant isolation enforced in the database.",
+      "tech": [
+        "Laravel",
+        "Livewire",
+        "FrankenPHP"
+      ],
+      "client": "Bit Extreme",
+      "period": "Sep 2026"
+    },
+    {
+      "title": "SkoolBeez EduHub",
+      "url": "https://hafiq.dev/projects/skoolbeez-eduhub",
+      "blurb": "Student learning app with notes, quizzes and games, plus points and badges to redeem.",
+      "tech": [
+        "Laravel",
+        "Livewire",
+        "PostgreSQL"
+      ],
+      "client": "SkoolBeez",
+      "period": "Sep 2026"
+    },
+    {
+      "title": "BCM",
+      "url": "https://hafiq.dev/projects/bcm",
+      "blurb": "Central content and forms service publishing to every company website via per-project API keys.",
+      "tech": [
+        "Laravel",
+        "Livewire",
+        "REST"
+      ],
+      "client": "Bit Extreme",
+      "period": "Sep 2026"
+    },
+    {
+      "title": "SkoolBeez PIBG",
+      "url": "https://hafiq.dev/projects/skoolbeez-pibg",
+      "blurb": "System of record for parent-teacher associations: members, meetings, contributions and statements.",
+      "tech": [
+        "Laravel",
+        "Livewire",
+        "Tailwind"
+      ],
+      "client": "SkoolBeez",
+      "period": "Aug 2026"
+    },
+    {
+      "title": "SkoolBeez Elite",
+      "url": "https://hafiq.dev/projects/skoolbeez-elite",
+      "blurb": "Operating platform for private and international schools, from admissions to billing.",
+      "tech": [
+        "Laravel",
+        "Livewire",
+        "PostgreSQL"
+      ],
+      "client": "SkoolBeez",
+      "period": "Jul 2026"
+    }
   ]
 }

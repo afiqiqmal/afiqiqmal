@@ -52,9 +52,9 @@ export function hero(p) {
 
 // ── Contributions (blue) ─────────────────────────────────────────────────────
 export function stats(d) {
-  const W = 450, H = 530, c = new Card(W, H, `GitHub stats: ${fmt(d.allTime)} contributions all time`);
+  const W = 450, H = 530, c = new Card(W, H, `${fmt(d.allTime)} contributions all time`);
   for (let i = 0; i < 4; i++) c.add(`<circle cx="400" cy="60" r="${50 + i * 22}" fill="none" stroke="#FFFFFF" stroke-opacity=".14"/>`);
-  c.label_(34, 52, `GitHub · since ${d.since ?? "—"}`, "#E9E4FF");
+  c.label_(34, 52, `Contributions · since ${d.since ?? "—"}`, "#E9E4FF");
   const big = compact(d.allTime);
   let size = 92; while (width(big, size, "D", -3) > 330 && size > 56) size -= 4;
   c.text(30, 138, big, { font: "D", size, fill: C.paper, ls: -3 });
@@ -166,7 +166,7 @@ export function history(d) {
   const best = ys.reduce((a, y) => (y.total > a.total ? y : a), ys[0]);
   c.label_(34, 52, "Contributions per year", C.ink);
   c.text(30, 132, d.years.length ? compact(best.total) : "—", { font: "D", size: 76, fill: C.ink, ls: -3 });
-  c.text(34, 164, d.years.length ? `in ${best.year}, the busiest year so far` : "waiting for the first GitHub sync", { font: "S", size: 15, fill: C.ink });
+  c.text(34, 164, d.years.length ? `in ${best.year}, the busiest year so far` : "waiting for the first sync", { font: "S", size: 15, fill: C.ink });
 
   const max = Math.max(1, ...ys.map((y) => y.total));
   const n = ys.length, area = W - 68, gap = n > 10 ? 6 : 10, bw = (area - gap * (n - 1)) / n;
@@ -245,6 +245,8 @@ export function project(f, repo, i, W = 300) {
     c.add(`<circle cx="${W - 30}" cy="30" r="64" fill="${accent}" fill-opacity="${m === MODES.dark ? 0.16 : 0.28}"/>`);
     c.add(`<rect x="26" y="26" width="44" height="44" rx="12" fill="${accent}"/>`);
     c.text(48, 56, f.title[0].toUpperCase(), { font: "D", size: 24, fill: C.ink, anchor: "middle" });
+    if (f.client) c.label_(84, 44, fit(f.client, 10, "M", W - 120, 1.4), m.muted, { size: 10 });
+    if (f.period) c.text(84, 62, f.period, { font: "M", size: 10, fill: m.fg, ls: 0.6 });
     c.text(26, 106, fit(f.title, 20, "D", W - 52), { font: "D", size: 20, fill: m.fg, ls: -0.3 });
     wrap(f.blurb, 13, "B", W - 52, 3).forEach((l, k) => c.text(26, 132 + k * 19, l, { font: "B", size: 13, fill: m.muted }));
     c.add(`<rect x="26" y="${H - 52}" width="${W - 52}" height="1" fill="${m.line}"/>`);
@@ -255,7 +257,7 @@ export function project(f, repo, i, W = 300) {
       c.text(26, H - 25, f.tech.join(" · "), { font: "M", size: 11, fill: m.muted });
     }
     if (repo) c.text(W - 26, H - 25, `★ ${fmt(repo.stars)}`, { font: "M", size: 11, fill: m.fg, anchor: "end" });
-    else if (f.url) c.text(W - 26, H - 25, `${host(f.url)} ↗`, { font: "M", size: 11, fill: m.fg, anchor: "end" });
+    else if (f.url && !f.period) c.text(W - 26, H - 25, `${host(f.url)} ↗`, { font: "M", size: 11, fill: m.fg, anchor: "end" });
     return c.render({ bg: m.bg, stroke: m.stroke });
   });
 }
