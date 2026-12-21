@@ -10,7 +10,7 @@
 <text x="26" y="132" class="B" font-size="13" fill="#A39B8F">Drop-in approval workflows for Eloquent</text>
 <text x="26" y="151" class="B" font-size="13" fill="#A39B8F">models.</text>
 <rect x="26" y="184" width="248" height="1" fill="#2E2B28"/>
-<circle cx="31" cy="207" r="5" fill="#777BB4"/>
+<circle cx="31" cy="207" r="5" fill="#4F5D95"/>
 <text x="42" y="211" class="M" font-size="11" fill="#A39B8F">PHP</text>
 <text x="274" y="211" class="M" font-size="11" fill="#F0EDE8" text-anchor="end">★ 4</text>
 </g>

@@ -4,7 +4,7 @@
 <defs><clipPath id="clip1"><rect x="6" y="6" width="438" height="144" rx="24"/></clipPath></defs>
 <g clip-path="url(#clip1)"><rect x="6" y="6" width="438" height="144" fill="#F5F5F0"/>
 <circle cx="416" cy="34" r="8" fill="#F27BA6"/>
-<text x="28" y="42" class="M" font-size="10" fill="#7A7060" letter-spacing="1.4">HAFIQ.DEV · NOV 19, 2026</text>
+<text x="28" y="42" class="M" font-size="10" fill="#7A7060" letter-spacing="1.4">MEDIUM.COM · NOV 19, 2026</text>
 <text x="28" y="76" class="D" font-size="18" fill="#151312" letter-spacing="-0.2">100 System Design Terms You Should Be</text>
 <text x="28" y="100" class="D" font-size="18" fill="#151312" letter-spacing="-0.2">Able to Explain in an Interview</text>
 </g>

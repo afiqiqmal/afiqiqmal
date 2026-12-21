@@ -1,247 +1,1626 @@
 {
- "source": "seed",
- "generatedAt": "2026-12-20T00:00:00Z",
+ "source": "github",
+ "generatedAt": "2026-12-21T01:09:30.371Z",
  "login": "afiqiqmal",
- "createdAt": null,
- "followers": null,
- "mergedPRs": null,
+ "createdAt": "2014-10-07T13:10:45Z",
+ "followers": 114,
+ "mergedPRs": 33,
  "repoCount": 52,
- "years": [],
- "days": [],
+ "years": [
+  {
+   "year": 2014,
+   "total": 1,
+   "commits": 0,
+   "prs": 0,
+   "reviews": 0,
+   "issues": 0
+  },
+  {
+   "year": 2015,
+   "total": 15,
+   "commits": 7,
+   "prs": 0,
+   "reviews": 0,
+   "issues": 0
+  },
+  {
+   "year": 2016,
+   "total": 82,
+   "commits": 73,
+   "prs": 0,
+   "reviews": 0,
+   "issues": 7
+  },
+  {
+   "year": 2017,
+   "total": 1158,
+   "commits": 1109,
+   "prs": 13,
+   "reviews": 0,
+   "issues": 7
+  },
+  {
+   "year": 2018,
+   "total": 1786,
+   "commits": 1754,
+   "prs": 9,
+   "reviews": 0,
+   "issues": 8
+  },
+  {
+   "year": 2019,
+   "total": 1993,
+   "commits": 1987,
+   "prs": 5,
+   "reviews": 0,
+   "issues": 0
+  },
+  {
+   "year": 2020,
+   "total": 4161,
+   "commits": 4142,
+   "prs": 6,
+   "reviews": 0,
+   "issues": 7
+  },
+  {
+   "year": 2021,
+   "total": 3872,
+   "commits": 3843,
+   "prs": 7,
+   "reviews": 0,
+   "issues": 5
+  },
+  {
+   "year": 2022,
+   "total": 269,
+   "commits": 242,
+   "prs": 8,
+   "reviews": 1,
+   "issues": 7
+  },
+  {
+   "year": 2023,
+   "total": 124,
+   "commits": 122,
+   "prs": 1,
+   "reviews": 0,
+   "issues": 0
+  },
+  {
+   "year": 2024,
+   "total": 12,
+   "commits": 6,
+   "prs": 3,
+   "reviews": 0,
+   "issues": 0
+  },
+  {
+   "year": 2025,
+   "total": 12,
+   "commits": 3,
+   "prs": 1,
+   "reviews": 0,
+   "issues": 6
+  },
+  {
+   "year": 2026,
+   "total": 10606,
+   "commits": 10582,
+   "prs": 5,
+   "reviews": 0,
+   "issues": 2
+  }
+ ],
+ "days": [
+  [
+   "2025-12-21",
+   0
+  ],
+  [
+   "2025-12-22",
+   0
+  ],
+  [
+   "2025-12-23",
+   0
+  ],
+  [
+   "2025-12-24",
+   0
+  ],
+  [
+   "2025-12-25",
+   0
+  ],
+  [
+   "2025-12-26",
+   0
+  ],
+  [
+   "2025-12-27",
+   0
+  ],
+  [
+   "2025-12-28",
+   0
+  ],
+  [
+   "2025-12-29",
+   0
+  ],
+  [
+   "2025-12-30",
+   0
+  ],
+  [
+   "2025-12-31",
+   0
+  ],
+  [
+   "2026-01-01",
+   0
+  ],
+  [
+   "2026-01-02",
+   0
+  ],
+  [
+   "2026-01-03",
+   0
+  ],
+  [
+   "2026-01-04",
+   0
+  ],
+  [
+   "2026-01-05",
+   0
+  ],
+  [
+   "2026-01-06",
+   0
+  ],
+  [
+   "2026-01-07",
+   0
+  ],
+  [
+   "2026-01-08",
+   0
+  ],
+  [
+   "2026-01-09",
+   0
+  ],
+  [
+   "2026-01-10",
+   0
+  ],
+  [
+   "2026-01-11",
+   0
+  ],
+  [
+   "2026-01-12",
+   0
+  ],
+  [
+   "2026-01-13",
+   0
+  ],
+  [
+   "2026-01-14",
+   0
+  ],
+  [
+   "2026-01-15",
+   0
+  ],
+  [
+   "2026-01-16",
+   0
+  ],
+  [
+   "2026-01-17",
+   0
+  ],
+  [
+   "2026-01-18",
+   1
+  ],
+  [
+   "2026-01-19",
+   0
+  ],
+  [
+   "2026-01-20",
+   0
+  ],
+  [
+   "2026-01-21",
+   0
+  ],
+  [
+   "2026-01-22",
+   0
+  ],
+  [
+   "2026-01-23",
+   0
+  ],
+  [
+   "2026-01-24",
+   0
+  ],
+  [
+   "2026-01-25",
+   0
+  ],
+  [
+   "2026-01-26",
+   0
+  ],
+  [
+   "2026-01-27",
+   1
+  ],
+  [
+   "2026-01-28",
+   0
+  ],
+  [
+   "2026-01-29",
+   0
+  ],
+  [
+   "2026-01-30",
+   0
+  ],
+  [
+   "2026-01-31",
+   0
+  ],
+  [
+   "2026-02-01",
+   0
+  ],
+  [
+   "2026-02-02",
+   0
+  ],
+  [
+   "2026-02-03",
+   0
+  ],
+  [
+   "2026-02-04",
+   0
+  ],
+  [
+   "2026-02-05",
+   0
+  ],
+  [
+   "2026-02-06",
+   0
+  ],
+  [
+   "2026-02-07",
+   0
+  ],
+  [
+   "2026-02-08",
+   3
+  ],
+  [
+   "2026-02-09",
+   19
+  ],
+  [
+   "2026-02-10",
+   2
+  ],
+  [
+   "2026-02-11",
+   4
+  ],
+  [
+   "2026-02-12",
+   3
+  ],
+  [
+   "2026-02-13",
+   0
+  ],
+  [
+   "2026-02-14",
+   4
+  ],
+  [
+   "2026-02-15",
+   15
+  ],
+  [
+   "2026-02-16",
+   6
+  ],
+  [
+   "2026-02-17",
+   0
+  ],
+  [
+   "2026-02-18",
+   0
+  ],
+  [
+   "2026-02-19",
+   0
+  ],
+  [
+   "2026-02-20",
+   0
+  ],
+  [
+   "2026-02-21",
+   0
+  ],
+  [
+   "2026-02-22",
+   0
+  ],
+  [
+   "2026-02-23",
+   0
+  ],
+  [
+   "2026-02-24",
+   1
+  ],
+  [
+   "2026-02-25",
+   5
+  ],
+  [
+   "2026-02-26",
+   4
+  ],
+  [
+   "2026-02-27",
+   11
+  ],
+  [
+   "2026-02-28",
+   3
+  ],
+  [
+   "2026-03-01",
+   4
+  ],
+  [
+   "2026-03-02",
+   9
+  ],
+  [
+   "2026-03-03",
+   3
+  ],
+  [
+   "2026-03-04",
+   17
+  ],
+  [
+   "2026-03-05",
+   14
+  ],
+  [
+   "2026-03-06",
+   13
+  ],
+  [
+   "2026-03-07",
+   10
+  ],
+  [
+   "2026-03-08",
+   5
+  ],
+  [
+   "2026-03-09",
+   4
+  ],
+  [
+   "2026-03-10",
+   8
+  ],
+  [
+   "2026-03-11",
+   11
+  ],
+  [
+   "2026-03-12",
+   34
+  ],
+  [
+   "2026-03-13",
+   5
+  ],
+  [
+   "2026-03-14",
+   2
+  ],
+  [
+   "2026-03-15",
+   37
+  ],
+  [
+   "2026-03-16",
+   3
+  ],
+  [
+   "2026-03-17",
+   1
+  ],
+  [
+   "2026-03-18",
+   3
+  ],
+  [
+   "2026-03-19",
+   0
+  ],
+  [
+   "2026-03-20",
+   11
+  ],
+  [
+   "2026-03-21",
+   4
+  ],
+  [
+   "2026-03-22",
+   1
+  ],
+  [
+   "2026-03-23",
+   0
+  ],
+  [
+   "2026-03-24",
+   0
+  ],
+  [
+   "2026-03-25",
+   0
+  ],
+  [
+   "2026-03-26",
+   0
+  ],
+  [
+   "2026-03-27",
+   2
+  ],
+  [
+   "2026-03-28",
+   1
+  ],
+  [
+   "2026-03-29",
+   0
+  ],
+  [
+   "2026-03-30",
+   7
+  ],
+  [
+   "2026-03-31",
+   14
+  ],
+  [
+   "2026-04-01",
+   0
+  ],
+  [
+   "2026-04-02",
+   19
+  ],
+  [
+   "2026-04-03",
+   43
+  ],
+  [
+   "2026-04-04",
+   3
+  ],
+  [
+   "2026-04-05",
+   0
+  ],
+  [
+   "2026-04-06",
+   0
+  ],
+  [
+   "2026-04-07",
+   2
+  ],
+  [
+   "2026-04-08",
+   0
+  ],
+  [
+   "2026-04-09",
+   1
+  ],
+  [
+   "2026-04-10",
+   27
+  ],
+  [
+   "2026-04-11",
+   1
+  ],
+  [
+   "2026-04-12",
+   6
+  ],
+  [
+   "2026-04-13",
+   1
+  ],
+  [
+   "2026-04-14",
+   18
+  ],
+  [
+   "2026-04-15",
+   28
+  ],
+  [
+   "2026-04-16",
+   53
+  ],
+  [
+   "2026-04-17",
+   51
+  ],
+  [
+   "2026-04-18",
+   27
+  ],
+  [
+   "2026-04-19",
+   27
+  ],
+  [
+   "2026-04-20",
+   43
+  ],
+  [
+   "2026-04-21",
+   76
+  ],
+  [
+   "2026-04-22",
+   36
+  ],
+  [
+   "2026-04-23",
+   32
+  ],
+  [
+   "2026-04-24",
+   78
+  ],
+  [
+   "2026-04-25",
+   21
+  ],
+  [
+   "2026-04-26",
+   53
+  ],
+  [
+   "2026-04-27",
+   45
+  ],
+  [
+   "2026-04-28",
+   1179
+  ],
+  [
+   "2026-04-29",
+   53
+  ],
+  [
+   "2026-04-30",
+   11
+  ],
+  [
+   "2026-05-01",
+   38
+  ],
+  [
+   "2026-05-02",
+   10
+  ],
+  [
+   "2026-05-03",
+   14
+  ],
+  [
+   "2026-05-04",
+   19
+  ],
+  [
+   "2026-05-05",
+   107
+  ],
+  [
+   "2026-05-06",
+   40
+  ],
+  [
+   "2026-05-07",
+   57
+  ],
+  [
+   "2026-05-08",
+   71
+  ],
+  [
+   "2026-05-09",
+   64
+  ],
+  [
+   "2026-05-10",
+   40
+  ],
+  [
+   "2026-05-11",
+   71
+  ],
+  [
+   "2026-05-12",
+   88
+  ],
+  [
+   "2026-05-13",
+   51
+  ],
+  [
+   "2026-05-14",
+   53
+  ],
+  [
+   "2026-05-15",
+   22
+  ],
+  [
+   "2026-05-16",
+   26
+  ],
+  [
+   "2026-05-17",
+   24
+  ],
+  [
+   "2026-05-18",
+   53
+  ],
+  [
+   "2026-05-19",
+   97
+  ],
+  [
+   "2026-05-20",
+   101
+  ],
+  [
+   "2026-05-21",
+   88
+  ],
+  [
+   "2026-05-22",
+   24
+  ],
+  [
+   "2026-05-23",
+   2
+  ],
+  [
+   "2026-05-24",
+   11
+  ],
+  [
+   "2026-05-25",
+   75
+  ],
+  [
+   "2026-05-26",
+   40
+  ],
+  [
+   "2026-05-27",
+   0
+  ],
+  [
+   "2026-05-28",
+   83
+  ],
+  [
+   "2026-05-29",
+   133
+  ],
+  [
+   "2026-05-30",
+   124
+  ],
+  [
+   "2026-05-31",
+   56
+  ],
+  [
+   "2026-06-01",
+   9
+  ],
+  [
+   "2026-06-02",
+   98
+  ],
+  [
+   "2026-06-03",
+   86
+  ],
+  [
+   "2026-06-04",
+   56
+  ],
+  [
+   "2026-06-05",
+   84
+  ],
+  [
+   "2026-06-06",
+   27
+  ],
+  [
+   "2026-06-07",
+   15
+  ],
+  [
+   "2026-06-08",
+   39
+  ],
+  [
+   "2026-06-09",
+   18
+  ],
+  [
+   "2026-06-10",
+   13
+  ],
+  [
+   "2026-06-11",
+   30
+  ],
+  [
+   "2026-06-12",
+   46
+  ],
+  [
+   "2026-06-13",
+   9
+  ],
+  [
+   "2026-06-14",
+   0
+  ],
+  [
+   "2026-06-15",
+   68
+  ],
+  [
+   "2026-06-16",
+   63
+  ],
+  [
+   "2026-06-17",
+   5
+  ],
+  [
+   "2026-06-18",
+   73
+  ],
+  [
+   "2026-06-19",
+   47
+  ],
+  [
+   "2026-06-20",
+   44
+  ],
+  [
+   "2026-06-21",
+   39
+  ],
+  [
+   "2026-06-22",
+   24
+  ],
+  [
+   "2026-06-23",
+   41
+  ],
+  [
+   "2026-06-24",
+   20
+  ],
+  [
+   "2026-06-25",
+   32
+  ],
+  [
+   "2026-06-26",
+   29
+  ],
+  [
+   "2026-06-27",
+   1
+  ],
+  [
+   "2026-06-28",
+   0
+  ],
+  [
+   "2026-06-29",
+   10
+  ],
+  [
+   "2026-06-30",
+   44
+  ],
+  [
+   "2026-07-01",
+   47
+  ],
+  [
+   "2026-07-02",
+   36
+  ],
+  [
+   "2026-07-03",
+   42
+  ],
+  [
+   "2026-07-04",
+   116
+  ],
+  [
+   "2026-07-05",
+   94
+  ],
+  [
+   "2026-07-06",
+   103
+  ],
+  [
+   "2026-07-07",
+   337
+  ],
+  [
+   "2026-07-08",
+   180
+  ],
+  [
+   "2026-07-09",
+   126
+  ],
+  [
+   "2026-07-10",
+   78
+  ],
+  [
+   "2026-07-11",
+   279
+  ],
+  [
+   "2026-07-12",
+   104
+  ],
+  [
+   "2026-07-13",
+   4
+  ],
+  [
+   "2026-07-14",
+   3
+  ],
+  [
+   "2026-07-15",
+   0
+  ],
+  [
+   "2026-07-16",
+   53
+  ],
+  [
+   "2026-07-17",
+   7
+  ],
+  [
+   "2026-07-18",
+   36
+  ],
+  [
+   "2026-07-19",
+   14
+  ],
+  [
+   "2026-07-20",
+   1
+  ],
+  [
+   "2026-07-21",
+   46
+  ],
+  [
+   "2026-07-22",
+   21
+  ],
+  [
+   "2026-07-23",
+   2
+  ],
+  [
+   "2026-07-24",
+   23
+  ],
+  [
+   "2026-07-25",
+   1
+  ],
+  [
+   "2026-07-26",
+   0
+  ],
+  [
+   "2026-07-27",
+   0
+  ],
+  [
+   "2026-07-28",
+   0
+  ],
+  [
+   "2026-07-29",
+   0
+  ],
+  [
+   "2026-07-30",
+   3
+  ],
+  [
+   "2026-07-31",
+   4
+  ],
+  [
+   "2026-08-01",
+   0
+  ],
+  [
+   "2026-08-02",
+   1
+  ],
+  [
+   "2026-08-03",
+   48
+  ],
+  [
+   "2026-08-04",
+   2
+  ],
+  [
+   "2026-08-05",
+   0
+  ],
+  [
+   "2026-08-06",
+   0
+  ],
+  [
+   "2026-08-07",
+   0
+  ],
+  [
+   "2026-08-08",
+   0
+  ],
+  [
+   "2026-08-09",
+   0
+  ],
+  [
+   "2026-08-10",
+   1
+  ],
+  [
+   "2026-08-11",
+   0
+  ],
+  [
+   "2026-08-12",
+   0
+  ],
+  [
+   "2026-08-13",
+   0
+  ],
+  [
+   "2026-08-14",
+   22
+  ],
+  [
+   "2026-08-15",
+   1
+  ],
+  [
+   "2026-08-16",
+   0
+  ],
+  [
+   "2026-08-17",
+   0
+  ],
+  [
+   "2026-08-18",
+   1
+  ],
+  [
+   "2026-08-19",
+   0
+  ],
+  [
+   "2026-08-20",
+   0
+  ],
+  [
+   "2026-08-21",
+   11
+  ],
+  [
+   "2026-08-22",
+   88
+  ],
+  [
+   "2026-08-23",
+   2
+  ],
+  [
+   "2026-08-24",
+   0
+  ],
+  [
+   "2026-08-25",
+   3
+  ],
+  [
+   "2026-08-26",
+   0
+  ],
+  [
+   "2026-08-27",
+   0
+  ],
+  [
+   "2026-08-28",
+   0
+  ],
+  [
+   "2026-08-29",
+   0
+  ],
+  [
+   "2026-08-30",
+   0
+  ],
+  [
+   "2026-08-31",
+   0
+  ],
+  [
+   "2026-09-01",
+   0
+  ],
+  [
+   "2026-09-02",
+   2
+  ],
+  [
+   "2026-09-03",
+   0
+  ],
+  [
+   "2026-09-04",
+   29
+  ],
+  [
+   "2026-09-05",
+   0
+  ],
+  [
+   "2026-09-06",
+   2
+  ],
+  [
+   "2026-09-07",
+   3
+  ],
+  [
+   "2026-09-08",
+   0
+  ],
+  [
+   "2026-09-09",
+   0
+  ],
+  [
+   "2026-09-10",
+   0
+  ],
+  [
+   "2026-09-11",
+   2
+  ],
+  [
+   "2026-09-12",
+   2
+  ],
+  [
+   "2026-09-13",
+   0
+  ],
+  [
+   "2026-09-14",
+   0
+  ],
+  [
+   "2026-09-15",
+   0
+  ],
+  [
+   "2026-09-16",
+   0
+  ],
+  [
+   "2026-09-17",
+   0
+  ],
+  [
+   "2026-09-18",
+   1
+  ],
+  [
+   "2026-09-19",
+   0
+  ],
+  [
+   "2026-09-20",
+   0
+  ],
+  [
+   "2026-09-21",
+   0
+  ],
+  [
+   "2026-09-22",
+   0
+  ],
+  [
+   "2026-09-23",
+   0
+  ],
+  [
+   "2026-09-24",
+   0
+  ],
+  [
+   "2026-09-25",
+   0
+  ],
+  [
+   "2026-09-26",
+   0
+  ],
+  [
+   "2026-09-27",
+   0
+  ],
+  [
+   "2026-09-28",
+   0
+  ],
+  [
+   "2026-09-29",
+   0
+  ],
+  [
+   "2026-09-30",
+   0
+  ],
+  [
+   "2026-10-01",
+   1
+  ],
+  [
+   "2026-10-02",
+   0
+  ],
+  [
+   "2026-10-03",
+   0
+  ],
+  [
+   "2026-10-04",
+   33
+  ],
+  [
+   "2026-10-05",
+   52
+  ],
+  [
+   "2026-10-06",
+   78
+  ],
+  [
+   "2026-10-07",
+   89
+  ],
+  [
+   "2026-10-08",
+   188
+  ],
+  [
+   "2026-10-09",
+   49
+  ],
+  [
+   "2026-10-10",
+   12
+  ],
+  [
+   "2026-10-11",
+   68
+  ],
+  [
+   "2026-10-12",
+   110
+  ],
+  [
+   "2026-10-13",
+   110
+  ],
+  [
+   "2026-10-14",
+   88
+  ],
+  [
+   "2026-10-15",
+   54
+  ],
+  [
+   "2026-10-16",
+   20
+  ],
+  [
+   "2026-10-17",
+   14
+  ],
+  [
+   "2026-10-18",
+   37
+  ],
+  [
+   "2026-10-19",
+   65
+  ],
+  [
+   "2026-10-20",
+   0
+  ],
+  [
+   "2026-10-21",
+   62
+  ],
+  [
+   "2026-10-22",
+   16
+  ],
+  [
+   "2026-10-23",
+   2
+  ],
+  [
+   "2026-10-24",
+   4
+  ],
+  [
+   "2026-10-25",
+   0
+  ],
+  [
+   "2026-10-26",
+   1
+  ],
+  [
+   "2026-10-27",
+   3
+  ],
+  [
+   "2026-10-28",
+   35
+  ],
+  [
+   "2026-10-29",
+   33
+  ],
+  [
+   "2026-10-30",
+   41
+  ],
+  [
+   "2026-10-31",
+   3
+  ],
+  [
+   "2026-11-01",
+   18
+  ],
+  [
+   "2026-11-02",
+   85
+  ],
+  [
+   "2026-11-03",
+   126
+  ],
+  [
+   "2026-11-04",
+   110
+  ],
+  [
+   "2026-11-05",
+   36
+  ],
+  [
+   "2026-11-06",
+   47
+  ],
+  [
+   "2026-11-07",
+   27
+  ],
+  [
+   "2026-11-08",
+   26
+  ],
+  [
+   "2026-11-09",
+   78
+  ],
+  [
+   "2026-11-10",
+   76
+  ],
+  [
+   "2026-11-11",
+   25
+  ],
+  [
+   "2026-11-12",
+   63
+  ],
+  [
+   "2026-11-13",
+   64
+  ],
+  [
+   "2026-11-14",
+   88
+  ],
+  [
+   "2026-11-15",
+   63
+  ],
+  [
+   "2026-11-16",
+   20
+  ],
+  [
+   "2026-11-17",
+   71
+  ],
+  [
+   "2026-11-18",
+   49
+  ],
+  [
+   "2026-11-19",
+   64
+  ],
+  [
+   "2026-11-20",
+   49
+  ],
+  [
+   "2026-11-21",
+   14
+  ],
+  [
+   "2026-11-22",
+   78
+  ],
+  [
+   "2026-11-23",
+   60
+  ],
+  [
+   "2026-11-24",
+   0
+  ],
+  [
+   "2026-11-25",
+   82
+  ],
+  [
+   "2026-11-26",
+   13
+  ],
+  [
+   "2026-11-27",
+   10
+  ],
+  [
+   "2026-11-28",
+   1
+  ],
+  [
+   "2026-11-29",
+   1
+  ],
+  [
+   "2026-11-30",
+   19
+  ],
+  [
+   "2026-12-01",
+   24
+  ],
+  [
+   "2026-12-02",
+   23
+  ],
+  [
+   "2026-12-03",
+   36
+  ],
+  [
+   "2026-12-04",
+   66
+  ],
+  [
+   "2026-12-05",
+   48
+  ],
+  [
+   "2026-12-06",
+   46
+  ],
+  [
+   "2026-12-07",
+   49
+  ],
+  [
+   "2026-12-08",
+   96
+  ],
+  [
+   "2026-12-09",
+   37
+  ],
+  [
+   "2026-12-10",
+   22
+  ],
+  [
+   "2026-12-11",
+   16
+  ],
+  [
+   "2026-12-12",
+   2
+  ],
+  [
+   "2026-12-13",
+   18
+  ],
+  [
+   "2026-12-14",
+   24
+  ],
+  [
+   "2026-12-15",
+   92
+  ],
+  [
+   "2026-12-16",
+   207
+  ],
+  [
+   "2026-12-17",
+   17
+  ],
+  [
+   "2026-12-18",
+   7
+  ],
+  [
+   "2026-12-19",
+   6
+  ],
+  [
+   "2026-12-20",
+   56
+  ],
+  [
+   "2026-12-21",
+   11
+  ]
+ ],
  "repos": [
   {
-   "name": "SharedChamber",
-   "description": "Android Secure SharedPreferences Using Facebook Conceal Encryption",
-   "url": "https://github.com/afiqiqmal/SharedChamber",
+   "name": "afiqiqmal",
+   "description": null,
+   "url": "https://github.com/afiqiqmal/afiqiqmal",
    "homepage": null,
-   "stars": 98,
-   "forks": 13,
-   "pushedAt": "2020-09-08T03:04:09Z",
-   "archived": false,
-   "language": "Java",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "AdminBSBMaterialDesign-laravel",
-   "description": "AdminBSB Material Design in Laravel.. visits -> https://adminbsblaravel.herokuapp.com/",
-   "url": "https://github.com/afiqiqmal/AdminBSBMaterialDesign-laravel",
-   "homepage": null,
-   "stars": 40,
-   "forks": 30,
-   "pushedAt": "2020-05-05T08:30:55Z",
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-21T01:09:14Z",
    "archived": false,
    "language": "JavaScript",
-   "color": null,
-   "languages": []
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     52159,
+     "#f1e05a"
+    ]
+   ]
   },
   {
-   "name": "MalaysiaHoliday",
-   "description": "Get list of holiday in Malaysia's Calendar",
-   "url": "https://github.com/afiqiqmal/MalaysiaHoliday",
+   "name": "name-based-username-generator-rs",
+   "description": "Generate usernames from real names in any culture and script. Rust port of afiqiqmal/name-based-username-generator: Malay, Chinese, Korean, Japanese, Vietnamese, Arabic, Indian, Cyrillic, Greek and more.",
+   "url": "https://github.com/afiqiqmal/name-based-username-generator-rs",
    "homepage": null,
-   "stars": 33,
-   "forks": 8,
-   "pushedAt": "2026-12-04T06:39:56Z",
-   "archived": false,
-   "language": "PHP",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "claude-security-audit",
-   "description": "Claude Code slash command for white-box security auditing with OWASP Top 10:2025 and NIST CSF 2.0 mapping",
-   "url": "https://github.com/afiqiqmal/claude-security-audit",
-   "homepage": null,
-   "stars": 26,
-   "forks": 9,
-   "pushedAt": "2026-03-04T03:29:25Z",
-   "archived": false,
-   "language": "Shell",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "parcel-track",
-   "description": "Parcel Tracker Packagist for Local Malaysia Parcel Courier . ",
-   "url": "https://github.com/afiqiqmal/parcel-track",
-   "homepage": "https://packagist.org/packages/afiqiqmal/parcel-track",
-   "stars": 18,
-   "forks": 10,
-   "pushedAt": "2023-04-19T21:25:07Z",
-   "archived": false,
-   "language": "PHP",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "DirectWhatapps-Laravel",
-   "description": "Easy way to send Whatapps directly from the browsers without save receipent phone number  Can be use with Desktop and Mobile.. visit here --> https://directwhatsapp.herokuapp.com/",
-   "url": "https://github.com/afiqiqmal/DirectWhatapps-Laravel",
-   "homepage": null,
-   "stars": 17,
-   "forks": 4,
-   "pushedAt": "2017-03-26T04:40:20Z",
-   "archived": false,
-   "language": "JavaScript",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "free-admin-klorofil-laravel",
-   "description": "Klorofil - Free Bootstrap dashboard template in Laravel",
-   "url": "https://github.com/afiqiqmal/free-admin-klorofil-laravel",
-   "homepage": "https://klorofilaravel.herokuapp.com",
-   "stars": 11,
-   "forks": 5,
-   "pushedAt": "2017-03-20T04:45:07Z",
-   "archived": false,
-   "language": "JavaScript",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "Esolat-Malaysia",
-   "description": "Packagist for E-Waktu Solat in Malaysia. Data from Jakim ",
-   "url": "https://github.com/afiqiqmal/Esolat-Malaysia",
-   "homepage": "https://packagist.org/packages/afiqiqmal/esolat-malaysia",
-   "stars": 10,
-   "forks": 6,
-   "pushedAt": "2018-10-09T08:59:32Z",
-   "archived": true,
-   "language": "PHP",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "Rpclient",
-   "description": "RaudhahPay Gateway PHP Library",
-   "url": "https://github.com/afiqiqmal/Rpclient",
-   "homepage": null,
-   "stars": 9,
-   "forks": 4,
-   "pushedAt": "2023-01-05T22:49:52Z",
-   "archived": false,
-   "language": "PHP",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "huawei-push",
-   "description": "PHP Wrapper class for huawei push kit",
-   "url": "https://github.com/afiqiqmal/huawei-push",
-   "homepage": null,
-   "stars": 9,
-   "forks": 10,
-   "pushedAt": "2021-12-02T07:32:45Z",
-   "archived": false,
-   "language": "PHP",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "EzyLogger",
-   "description": "Simple Logger for Android",
-   "url": "https://github.com/afiqiqmal/EzyLogger",
-   "homepage": null,
-   "stars": 8,
-   "forks": 2,
-   "pushedAt": "2020-09-08T03:05:17Z",
-   "archived": false,
-   "language": "Java",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "SharedChamber-Kotlin",
-   "description": "Android Secure SharedPreferences Kotlin Using Facebook Conceal Encryption",
-   "url": "https://github.com/afiqiqmal/SharedChamber-Kotlin",
-   "homepage": null,
-   "stars": 6,
+   "stars": 0,
    "forks": 0,
-   "pushedAt": "2020-09-08T03:04:37Z",
+   "pushedAt": "2026-12-14T23:40:23Z",
    "archived": false,
-   "language": "Kotlin",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "MVP-Android",
-   "description": "This is example setup of MVP Android",
-   "url": "https://github.com/afiqiqmal/MVP-Android",
-   "homepage": null,
-   "stars": 5,
-   "forks": 0,
-   "pushedAt": "2018-06-13T15:31:16Z",
-   "archived": false,
-   "language": "Java",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "approval-laravel",
-   "description": "Approval Package for Laravel",
-   "url": "https://github.com/afiqiqmal/approval-laravel",
-   "homepage": null,
-   "stars": 4,
-   "forks": 3,
-   "pushedAt": "2025-05-30T07:21:53Z",
-   "archived": false,
-   "language": "PHP",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "Android-Color",
-   "description": "Android Collection XML Color Palettes",
-   "url": "https://github.com/afiqiqmal/Android-Color",
-   "homepage": null,
-   "stars": 3,
-   "forks": 0,
-   "pushedAt": "2017-03-20T09:29:02Z",
-   "archived": false,
-   "language": null,
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "blatui-starter-kit",
-   "description": "A Laravel 13 starter kit \u2014 BlatUI UI, Livewire 4, and Fortify authentication (auth, dashboard, settings, dark mode, Pest).",
-   "url": "https://github.com/afiqiqmal/blatui-starter-kit",
-   "homepage": null,
-   "stars": 2,
-   "forks": 1,
-   "pushedAt": "2026-07-23T08:56:47Z",
-   "archived": false,
-   "language": "Blade",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "hashslug-laravel",
-   "description": "HashSlug for Laravel Model",
-   "url": "https://github.com/afiqiqmal/hashslug-laravel",
-   "homepage": null,
-   "stars": 2,
-   "forks": 0,
-   "pushedAt": "2018-10-08T06:22:06Z",
-   "archived": false,
-   "language": "PHP",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "Custom-Tablayout-android",
-   "description": "Small hack on Custom TabLayout",
-   "url": "https://github.com/afiqiqmal/Custom-Tablayout-android",
-   "homepage": null,
-   "stars": 2,
-   "forks": 2,
-   "pushedAt": "2016-08-20T17:27:06Z",
-   "archived": false,
-   "language": null,
-   "color": null,
-   "languages": []
+   "language": "Rust",
+   "color": "#dea584",
+   "languages": [
+    [
+     "Rust",
+     163192,
+     "#dea584"
+    ],
+    [
+     "PHP",
+     3287,
+     "#4F5D95"
+    ]
+   ]
   },
   {
    "name": "name-based-username-generator",
@@ -253,164 +1632,52 @@
    "pushedAt": "2026-12-14T23:40:14Z",
    "archived": false,
    "language": "PHP",
-   "color": null,
-   "languages": []
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     203424,
+     "#4F5D95"
+    ]
+   ]
   },
   {
-   "name": "laravel-starter-sh",
-   "description": "Simple .sh script to create laravel project",
-   "url": "https://github.com/afiqiqmal/laravel-starter-sh",
-   "homepage": null,
-   "stars": 1,
-   "forks": 0,
-   "pushedAt": "2018-02-10T10:53:45Z",
-   "archived": false,
-   "language": "Shell",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "Problem-Solving-And-Answer-in-java",
-   "description": "Competitive Programming in Java Q/A",
-   "url": "https://github.com/afiqiqmal/Problem-Solving-And-Answer-in-java",
-   "homepage": null,
-   "stars": 1,
-   "forks": 0,
-   "pushedAt": "2016-09-15T18:08:06Z",
-   "archived": false,
-   "language": "Java",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "afiqiqmal.github.io",
-   "description": "Just a simple resume",
-   "url": "https://github.com/afiqiqmal/afiqiqmal.github.io",
-   "homepage": "https://portfolio.mhitech.me/",
-   "stars": 1,
-   "forks": 0,
-   "pushedAt": "2019-03-06T04:57:30Z",
-   "archived": false,
-   "language": "CSS",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "AdminLTE-laravel-template",
-   "description": "laravel with adminlte",
-   "url": "https://github.com/afiqiqmal/AdminLTE-laravel-template",
-   "homepage": null,
-   "stars": 1,
-   "forks": 0,
-   "pushedAt": "2017-04-16T08:09:47Z",
-   "archived": false,
-   "language": "JavaScript",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "MVP-Android-Kotlin",
-   "description": "Just a simple mvp for kotlin android",
-   "url": "https://github.com/afiqiqmal/MVP-Android-Kotlin",
-   "homepage": null,
-   "stars": 1,
-   "forks": 0,
-   "pushedAt": "2018-03-21T08:31:37Z",
-   "archived": false,
-   "language": "Kotlin",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "My-Android-Base-Code",
-   "description": "My Base Code for android for faster development",
-   "url": "https://github.com/afiqiqmal/My-Android-Base-Code",
-   "homepage": null,
-   "stars": 1,
-   "forks": 0,
-   "pushedAt": "2017-09-05T14:28:50Z",
-   "archived": false,
-   "language": "Java",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "country-holiday",
-   "description": "A PHP package to retrieve holiday dates for various countries.",
-   "url": "https://github.com/afiqiqmal/country-holiday",
-   "homepage": null,
-   "stars": 1,
-   "forks": 0,
-   "pushedAt": "2026-12-04T06:39:54Z",
-   "archived": false,
-   "language": "PHP",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "lara-pass-policy",
-   "description": "Laravel Password History Policy",
-   "url": "https://github.com/afiqiqmal/lara-pass-policy",
-   "homepage": null,
-   "stars": 1,
-   "forks": 2,
-   "pushedAt": "2026-01-18T12:35:13Z",
-   "archived": true,
-   "language": "PHP",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "dummy-stash",
-   "description": "use for public file",
-   "url": "https://github.com/afiqiqmal/dummy-stash",
+   "name": "malaysia-holiday-rs",
+   "description": "Rust port of afiqiqmal/MalaysiaHoliday: Malaysian public and school holidays",
+   "url": "https://github.com/afiqiqmal/malaysia-holiday-rs",
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2018-06-18T12:37:11Z",
+   "pushedAt": "2026-12-09T02:25:00Z",
    "archived": false,
-   "language": null,
-   "color": null,
-   "languages": []
+   "language": "Rust",
+   "color": "#dea584",
+   "languages": [
+    [
+     "Rust",
+     46161,
+     "#dea584"
+    ]
+   ]
   },
   {
-   "name": "Change-background-color-dynamically",
-   "description": "Change HTML Random Color Dynamically",
-   "url": "https://github.com/afiqiqmal/Change-background-color-dynamically",
+   "name": "country-holiday-rs",
+   "description": "Rust port of afiqiqmal/country-holiday: public holidays for any country on officeholidays.com",
+   "url": "https://github.com/afiqiqmal/country-holiday-rs",
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2015-12-02T11:29:43Z",
+   "pushedAt": "2026-12-09T02:24:57Z",
    "archived": false,
-   "language": "HTML",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "Detect-IE-PHP-and-JS",
-   "description": null,
-   "url": "https://github.com/afiqiqmal/Detect-IE-PHP-and-JS",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2015-12-02T11:22:45Z",
-   "archived": false,
-   "language": "JavaScript",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "rasa-bot-training",
-   "description": null,
-   "url": "https://github.com/afiqiqmal/rasa-bot-training",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2020-11-20T09:09:36Z",
-   "archived": false,
-   "language": "Python",
-   "color": null,
-   "languages": []
+   "language": "Rust",
+   "color": "#dea584",
+   "languages": [
+    [
+     "Rust",
+     29825,
+     "#dea584"
+    ]
+   ]
   },
   {
    "name": "gsc-mcp",
@@ -422,34 +1689,115 @@
    "pushedAt": "2026-12-04T08:38:48Z",
    "archived": false,
    "language": "TypeScript",
-   "color": null,
-   "languages": []
+   "color": "#3178c6",
+   "languages": [
+    [
+     "TypeScript",
+     114967,
+     "#3178c6"
+    ],
+    [
+     "JavaScript",
+     24551,
+     "#f1e05a"
+    ]
+   ]
   },
   {
-   "name": "Thumbprint-test",
-   "description": null,
-   "url": "https://github.com/afiqiqmal/Thumbprint-test",
+   "name": "MalaysiaHoliday",
+   "description": "Get list of holiday in Malaysia's Calendar",
+   "url": "https://github.com/afiqiqmal/MalaysiaHoliday",
+   "homepage": null,
+   "stars": 33,
+   "forks": 8,
+   "pushedAt": "2026-12-04T06:39:56Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     35881,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "country-holiday",
+   "description": "A PHP package to retrieve holiday dates for various countries.",
+   "url": "https://github.com/afiqiqmal/country-holiday",
+   "homepage": null,
+   "stars": 1,
+   "forks": 0,
+   "pushedAt": "2026-12-04T06:39:54Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     33654,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "commit-leaderboard",
+   "description": "Live commit leaderboard for a wall display — Cloudflare Workers + D1, polling GitHub and Bitbucket across every branch",
+   "url": "https://github.com/afiqiqmal/commit-leaderboard",
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2015-11-13T11:27:22Z",
+   "pushedAt": "2026-08-25T14:35:56Z",
    "archived": false,
-   "language": null,
-   "color": null,
-   "languages": []
+   "language": "TypeScript",
+   "color": "#3178c6",
+   "languages": [
+    [
+     "TypeScript",
+     386725,
+     "#3178c6"
+    ],
+    [
+     "JavaScript",
+     61273,
+     "#f1e05a"
+    ],
+    [
+     "HTML",
+     12393,
+     "#e34c26"
+    ],
+    [
+     "Shell",
+     6482,
+     "#89e051"
+    ],
+    [
+     "CSS",
+     2161,
+     "#663399"
+    ]
+   ]
   },
   {
-   "name": "wordlists",
-   "description": "wordlist collection",
-   "url": "https://github.com/afiqiqmal/wordlists",
+   "name": "onewaysms",
+   "description": "OneWaySMS notification channel for Laravel",
+   "url": "https://github.com/afiqiqmal/onewaysms",
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2021-05-27T12:34:54Z",
+   "pushedAt": "2026-08-14T04:52:57Z",
    "archived": false,
-   "language": null,
-   "color": null,
-   "languages": []
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     42061,
+     "#4F5D95"
+    ]
+   ]
   },
   {
    "name": "bitextreme-toolkit",
@@ -465,30 +1813,67 @@
    "languages": []
   },
   {
-   "name": "Web",
-   "description": "Web application beta test",
-   "url": "https://github.com/afiqiqmal/Web",
+   "name": "blatui-starter-kit",
+   "description": "A Laravel 13 starter kit — BlatUI UI, Livewire 4, and Fortify authentication (auth, dashboard, settings, dark mode, Pest).",
+   "url": "https://github.com/afiqiqmal/blatui-starter-kit",
    "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2015-12-08T08:37:44Z",
+   "stars": 2,
+   "forks": 1,
+   "pushedAt": "2026-07-23T08:56:47Z",
    "archived": false,
-   "language": "JavaScript",
-   "color": null,
-   "languages": []
+   "language": "Blade",
+   "color": "#f7523f",
+   "languages": [
+    [
+     "Blade",
+     154814,
+     "#f7523f"
+    ],
+    [
+     "PHP",
+     80550,
+     "#4F5D95"
+    ],
+    [
+     "CSS",
+     64426,
+     "#663399"
+    ],
+    [
+     "JavaScript",
+     62944,
+     "#f1e05a"
+    ]
+   ]
   },
   {
-   "name": "afiqiqmal",
-   "description": null,
-   "url": "https://github.com/afiqiqmal/afiqiqmal",
-   "homepage": null,
+   "name": "nadi-atlas",
+   "description": "Interactive intelligence dashboard for Malaysia's 1,099 NADI digital community centres — search, filter, map & analytics.",
+   "url": "https://github.com/afiqiqmal/nadi-atlas",
+   "homepage": "https://nadi-skmm-afiqiqmals-projects.vercel.app",
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2026-05-20T02:38:19Z",
+   "pushedAt": "2026-06-12T04:39:01Z",
    "archived": false,
-   "language": null,
-   "color": null,
-   "languages": []
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     101025,
+     "#f1e05a"
+    ],
+    [
+     "CSS",
+     4634,
+     "#663399"
+    ],
+    [
+     "HTML",
+     3846,
+     "#e34c26"
+    ]
+   ]
   },
   {
    "name": "postgres-etl-100m",
@@ -500,8 +1885,14 @@
    "pushedAt": "2026-06-05T06:46:19Z",
    "archived": false,
    "language": "Python",
-   "color": null,
-   "languages": []
+   "color": "#3572A5",
+   "languages": [
+    [
+     "Python",
+     15248,
+     "#3572A5"
+    ]
+   ]
   },
   {
    "name": "claude-poc-design",
@@ -513,34 +1904,485 @@
    "pushedAt": "2026-03-07T00:25:53Z",
    "archived": false,
    "language": "Shell",
+   "color": "#89e051",
+   "languages": [
+    [
+     "Shell",
+     11549,
+     "#89e051"
+    ]
+   ]
+  },
+  {
+   "name": "claude-security-audit",
+   "description": "Claude Code slash command for white-box security auditing with OWASP Top 10:2025 and NIST CSF 2.0 mapping",
+   "url": "https://github.com/afiqiqmal/claude-security-audit",
+   "homepage": null,
+   "stars": 26,
+   "forks": 9,
+   "pushedAt": "2026-03-04T03:29:25Z",
+   "archived": false,
+   "language": "Shell",
+   "color": "#89e051",
+   "languages": [
+    [
+     "Shell",
+     35053,
+     "#89e051"
+    ]
+   ]
+  },
+  {
+   "name": "lara-pass-policy",
+   "description": "Laravel Password History Policy",
+   "url": "https://github.com/afiqiqmal/lara-pass-policy",
+   "homepage": null,
+   "stars": 1,
+   "forks": 2,
+   "pushedAt": "2026-01-18T12:35:13Z",
+   "archived": true,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     16977,
+     "#4F5D95"
+    ],
+    [
+     "Vue",
+     2826,
+     "#41b883"
+    ],
+    [
+     "Blade",
+     2015,
+     "#f7523f"
+    ]
+   ]
+  },
+  {
+   "name": "approval-laravel",
+   "description": "Approval Package for Laravel",
+   "url": "https://github.com/afiqiqmal/approval-laravel",
+   "homepage": null,
+   "stars": 4,
+   "forks": 3,
+   "pushedAt": "2025-05-30T07:21:53Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     27016,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "parcel-track",
+   "description": "Parcel Tracker Packagist for Local Malaysia Parcel Courier . ",
+   "url": "https://github.com/afiqiqmal/parcel-track",
+   "homepage": "https://packagist.org/packages/afiqiqmal/parcel-track",
+   "stars": 18,
+   "forks": 10,
+   "pushedAt": "2023-04-19T21:25:07Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     60401,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "Rpclient",
+   "description": "RaudhahPay Gateway PHP Library",
+   "url": "https://github.com/afiqiqmal/Rpclient",
+   "homepage": null,
+   "stars": 9,
+   "forks": 4,
+   "pushedAt": "2023-01-05T22:49:52Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     37241,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "nextjs-blog",
+   "description": "Tutorial NextJS",
+   "url": "https://github.com/afiqiqmal/nextjs-blog",
+   "homepage": "nextjs-blog-afiqiqmal.vercel.app",
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2022-03-01T02:34:09Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     8628,
+     "#f1e05a"
+    ],
+    [
+     "CSS",
+     1299,
+     "#663399"
+    ]
+   ]
+  },
+  {
+   "name": "huawei-push",
+   "description": "PHP Wrapper class for huawei push kit",
+   "url": "https://github.com/afiqiqmal/huawei-push",
+   "homepage": null,
+   "stars": 9,
+   "forks": 10,
+   "pushedAt": "2021-12-02T07:32:45Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     51084,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "wordlists",
+   "description": "wordlist collection",
+   "url": "https://github.com/afiqiqmal/wordlists",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2021-05-27T12:34:54Z",
+   "archived": false,
+   "language": null,
    "color": null,
    "languages": []
   },
   {
-   "name": "malaysia-holiday-rs",
-   "description": "Rust port of afiqiqmal/MalaysiaHoliday: Malaysian public and school holidays",
-   "url": "https://github.com/afiqiqmal/malaysia-holiday-rs",
+   "name": "rasa-bot-training",
+   "description": null,
+   "url": "https://github.com/afiqiqmal/rasa-bot-training",
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2026-12-09T02:25:00Z",
+   "pushedAt": "2020-11-20T09:09:36Z",
    "archived": false,
-   "language": "Rust",
+   "language": "Python",
+   "color": "#3572A5",
+   "languages": [
+    [
+     "Python",
+     1759,
+     "#3572A5"
+    ]
+   ]
+  },
+  {
+   "name": "EzyLogger",
+   "description": "Simple Logger for Android",
+   "url": "https://github.com/afiqiqmal/EzyLogger",
+   "homepage": null,
+   "stars": 8,
+   "forks": 2,
+   "pushedAt": "2020-09-08T03:05:17Z",
+   "archived": false,
+   "language": "Java",
+   "color": "#b07219",
+   "languages": [
+    [
+     "Java",
+     24083,
+     "#b07219"
+    ]
+   ]
+  },
+  {
+   "name": "SharedChamber-Kotlin",
+   "description": "Android Secure SharedPreferences Kotlin Using Facebook Conceal Encryption",
+   "url": "https://github.com/afiqiqmal/SharedChamber-Kotlin",
+   "homepage": null,
+   "stars": 6,
+   "forks": 0,
+   "pushedAt": "2020-09-08T03:04:37Z",
+   "archived": false,
+   "language": "Kotlin",
+   "color": "#A97BFF",
+   "languages": [
+    [
+     "Kotlin",
+     94890,
+     "#A97BFF"
+    ]
+   ]
+  },
+  {
+   "name": "SharedChamber",
+   "description": "Android Secure SharedPreferences Using Facebook Conceal Encryption",
+   "url": "https://github.com/afiqiqmal/SharedChamber",
+   "homepage": null,
+   "stars": 98,
+   "forks": 13,
+   "pushedAt": "2020-09-08T03:04:09Z",
+   "archived": false,
+   "language": "Java",
+   "color": "#b07219",
+   "languages": [
+    [
+     "Java",
+     102519,
+     "#b07219"
+    ]
+   ]
+  },
+  {
+   "name": "AdminBSBMaterialDesign-laravel",
+   "description": "AdminBSB Material Design in Laravel.. visits -> https://adminbsblaravel.herokuapp.com/",
+   "url": "https://github.com/afiqiqmal/AdminBSBMaterialDesign-laravel",
+   "homepage": null,
+   "stars": 40,
+   "forks": 30,
+   "pushedAt": "2020-05-05T08:30:55Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     6235615,
+     "#f1e05a"
+    ],
+    [
+     "HTML",
+     531434,
+     "#e34c26"
+    ],
+    [
+     "CoffeeScript",
+     83631,
+     "#244776"
+    ],
+    [
+     "PHP",
+     79233,
+     "#4F5D95"
+    ],
+    [
+     "Vue",
+     563,
+     "#41b883"
+    ],
+    [
+     "CSS",
+     484,
+     "#663399"
+    ],
+    [
+     "Shell",
+     444,
+     "#89e051"
+    ]
+   ]
+  },
+  {
+   "name": "afiqiqmal.github.io",
+   "description": "Just a simple resume",
+   "url": "https://github.com/afiqiqmal/afiqiqmal.github.io",
+   "homepage": "https://portfolio.mhitech.me/",
+   "stars": 1,
+   "forks": 0,
+   "pushedAt": "2019-03-06T04:57:30Z",
+   "archived": false,
+   "language": "CSS",
+   "color": "#663399",
+   "languages": [
+    [
+     "CSS",
+     80374,
+     "#663399"
+    ],
+    [
+     "JavaScript",
+     31680,
+     "#f1e05a"
+    ],
+    [
+     "HTML",
+     19875,
+     "#e34c26"
+    ]
+   ]
+  },
+  {
+   "name": "Esolat-Malaysia",
+   "description": "Packagist for E-Waktu Solat in Malaysia. Data from Jakim ",
+   "url": "https://github.com/afiqiqmal/Esolat-Malaysia",
+   "homepage": "https://packagist.org/packages/afiqiqmal/esolat-malaysia",
+   "stars": 10,
+   "forks": 6,
+   "pushedAt": "2018-10-09T08:59:32Z",
+   "archived": true,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     49486,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "hashslug-laravel",
+   "description": "HashSlug for Laravel Model",
+   "url": "https://github.com/afiqiqmal/hashslug-laravel",
+   "homepage": null,
+   "stars": 2,
+   "forks": 0,
+   "pushedAt": "2018-10-08T06:22:06Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     6200,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "dummy-stash",
+   "description": "use for public file",
+   "url": "https://github.com/afiqiqmal/dummy-stash",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2018-06-18T12:37:11Z",
+   "archived": false,
+   "language": null,
    "color": null,
    "languages": []
   },
   {
-   "name": "name-based-username-generator-rs",
-   "description": "Generate usernames from real names in any culture and script. Rust port of afiqiqmal/name-based-username-generator: Malay, Chinese, Korean, Japanese, Vietnamese, Arabic, Indian, Cyrillic, Greek and more.",
-   "url": "https://github.com/afiqiqmal/name-based-username-generator-rs",
+   "name": "MVP-Android",
+   "description": "This is example setup of MVP Android",
+   "url": "https://github.com/afiqiqmal/MVP-Android",
+   "homepage": null,
+   "stars": 5,
+   "forks": 0,
+   "pushedAt": "2018-06-13T15:31:16Z",
+   "archived": false,
+   "language": "Java",
+   "color": "#b07219",
+   "languages": [
+    [
+     "Java",
+     181855,
+     "#b07219"
+    ]
+   ]
+  },
+  {
+   "name": "MVP-Android-Kotlin",
+   "description": "Just a simple mvp for kotlin android",
+   "url": "https://github.com/afiqiqmal/MVP-Android-Kotlin",
+   "homepage": null,
+   "stars": 1,
+   "forks": 0,
+   "pushedAt": "2018-03-21T08:31:37Z",
+   "archived": false,
+   "language": "Kotlin",
+   "color": "#A97BFF",
+   "languages": [
+    [
+     "Kotlin",
+     89782,
+     "#A97BFF"
+    ]
+   ]
+  },
+  {
+   "name": "laravel-starter-sh",
+   "description": "Simple .sh script to create laravel project",
+   "url": "https://github.com/afiqiqmal/laravel-starter-sh",
+   "homepage": null,
+   "stars": 1,
+   "forks": 0,
+   "pushedAt": "2018-02-10T10:53:45Z",
+   "archived": false,
+   "language": "Shell",
+   "color": "#89e051",
+   "languages": [
+    [
+     "Shell",
+     2482,
+     "#89e051"
+    ]
+   ]
+  },
+  {
+   "name": "Laravel-Base-Project",
+   "description": "Just a base laravel with ready made method function include. ",
+   "url": "https://github.com/afiqiqmal/Laravel-Base-Project",
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2026-12-14T23:40:23Z",
+   "pushedAt": "2018-02-10T10:26:20Z",
    "archived": false,
-   "language": "Rust",
-   "color": null,
-   "languages": []
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     201238,
+     "#4F5D95"
+    ],
+    [
+     "HTML",
+     37101,
+     "#e34c26"
+    ],
+    [
+     "Vue",
+     565,
+     "#41b883"
+    ]
+   ]
+  },
+  {
+   "name": "My-Android-Base-Code",
+   "description": "My Base Code for android for faster development",
+   "url": "https://github.com/afiqiqmal/My-Android-Base-Code",
+   "homepage": null,
+   "stars": 1,
+   "forks": 0,
+   "pushedAt": "2017-09-05T14:28:50Z",
+   "archived": false,
+   "language": "Java",
+   "color": "#b07219",
+   "languages": [
+    [
+     "Java",
+     130683,
+     "#b07219"
+    ]
+   ]
   },
   {
    "name": "Tradisional-Cipher-Android",
@@ -552,6 +2394,103 @@
    "pushedAt": "2017-04-21T02:26:34Z",
    "archived": false,
    "language": "Java",
+   "color": "#b07219",
+   "languages": [
+    [
+     "Java",
+     28826,
+     "#b07219"
+    ]
+   ]
+  },
+  {
+   "name": "AdminLTE-laravel-template",
+   "description": "laravel with adminlte",
+   "url": "https://github.com/afiqiqmal/AdminLTE-laravel-template",
+   "homepage": null,
+   "stars": 1,
+   "forks": 0,
+   "pushedAt": "2017-04-16T08:09:47Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     2903956,
+     "#f1e05a"
+    ],
+    [
+     "HTML",
+     2302391,
+     "#e34c26"
+    ],
+    [
+     "PHP",
+     80897,
+     "#4F5D95"
+    ],
+    [
+     "Vue",
+     563,
+     "#41b883"
+    ],
+    [
+     "ApacheConf",
+     553,
+     "#d12127"
+    ]
+   ]
+  },
+  {
+   "name": "DirectWhatapps-Laravel",
+   "description": "Easy way to send Whatapps directly from the browsers without save receipent phone number  Can be use with Desktop and Mobile.. visit here --> https://directwhatsapp.herokuapp.com/",
+   "url": "https://github.com/afiqiqmal/DirectWhatapps-Laravel",
+   "homepage": null,
+   "stars": 17,
+   "forks": 4,
+   "pushedAt": "2017-03-26T04:40:20Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     110164,
+     "#f1e05a"
+    ],
+    [
+     "PHP",
+     75381,
+     "#4F5D95"
+    ],
+    [
+     "HTML",
+     6383,
+     "#e34c26"
+    ],
+    [
+     "Vue",
+     563,
+     "#41b883"
+    ],
+    [
+     "ApacheConf",
+     553,
+     "#d12127"
+    ]
+   ]
+  },
+  {
+   "name": "Android-Color",
+   "description": "Android Collection XML Color Palettes",
+   "url": "https://github.com/afiqiqmal/Android-Color",
+   "homepage": null,
+   "stars": 3,
+   "forks": 0,
+   "pushedAt": "2017-03-20T09:29:02Z",
+   "archived": false,
+   "language": null,
    "color": null,
    "languages": []
   },
@@ -565,6 +2504,103 @@
    "pushedAt": "2017-03-20T08:37:33Z",
    "archived": false,
    "language": "HTML",
+   "color": "#e34c26",
+   "languages": [
+    [
+     "HTML",
+     155958,
+     "#e34c26"
+    ],
+    [
+     "PHP",
+     75018,
+     "#4F5D95"
+    ],
+    [
+     "JavaScript",
+     27442,
+     "#f1e05a"
+    ],
+    [
+     "Vue",
+     563,
+     "#41b883"
+    ],
+    [
+     "ApacheConf",
+     553,
+     "#d12127"
+    ]
+   ]
+  },
+  {
+   "name": "free-admin-klorofil-laravel",
+   "description": "Klorofil - Free Bootstrap dashboard template in Laravel",
+   "url": "https://github.com/afiqiqmal/free-admin-klorofil-laravel",
+   "homepage": "https://klorofilaravel.herokuapp.com",
+   "stars": 11,
+   "forks": 5,
+   "pushedAt": "2017-03-20T04:45:07Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     218401,
+     "#f1e05a"
+    ],
+    [
+     "HTML",
+     103222,
+     "#e34c26"
+    ],
+    [
+     "PHP",
+     76093,
+     "#4F5D95"
+    ],
+    [
+     "Vue",
+     563,
+     "#41b883"
+    ],
+    [
+     "ApacheConf",
+     553,
+     "#d12127"
+    ]
+   ]
+  },
+  {
+   "name": "Problem-Solving-And-Answer-in-java",
+   "description": "Competitive Programming in Java Q/A",
+   "url": "https://github.com/afiqiqmal/Problem-Solving-And-Answer-in-java",
+   "homepage": null,
+   "stars": 1,
+   "forks": 0,
+   "pushedAt": "2016-09-15T18:08:06Z",
+   "archived": false,
+   "language": "Java",
+   "color": "#b07219",
+   "languages": [
+    [
+     "Java",
+     145069,
+     "#b07219"
+    ]
+   ]
+  },
+  {
+   "name": "Custom-Tablayout-android",
+   "description": "Small hack on Custom TabLayout",
+   "url": "https://github.com/afiqiqmal/Custom-Tablayout-android",
+   "homepage": null,
+   "stars": 2,
+   "forks": 2,
+   "pushedAt": "2016-08-20T17:27:06Z",
+   "archived": false,
+   "language": null,
    "color": null,
    "languages": []
   },
@@ -578,21 +2614,14 @@
    "pushedAt": "2016-08-20T16:59:49Z",
    "archived": false,
    "language": "JavaScript",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "country-holiday-rs",
-   "description": "Rust port of afiqiqmal/country-holiday: public holidays for any country on officeholidays.com",
-   "url": "https://github.com/afiqiqmal/country-holiday-rs",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-09T02:24:57Z",
-   "archived": false,
-   "language": "Rust",
-   "color": null,
-   "languages": []
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     223,
+     "#f1e05a"
+    ]
+   ]
   },
   {
    "name": "Matlab-Preprocessing-Tool-DBS",
@@ -603,74 +2632,102 @@
    "forks": 0,
    "pushedAt": "2016-02-10T10:57:21Z",
    "archived": false,
-   "language": "Matlab",
-   "color": null,
-   "languages": []
+   "language": "MATLAB",
+   "color": "#e16737",
+   "languages": [
+    [
+     "MATLAB",
+     1378411,
+     "#e16737"
+    ]
+   ]
   },
   {
-   "name": "commit-leaderboard",
-   "description": "Live commit leaderboard for a wall display \u2014 Cloudflare Workers + D1, polling GitHub and Bitbucket across every branch",
-   "url": "https://github.com/afiqiqmal/commit-leaderboard",
+   "name": "Web",
+   "description": "Web application beta test",
+   "url": "https://github.com/afiqiqmal/Web",
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2026-08-25T14:35:56Z",
-   "archived": false,
-   "language": "TypeScript",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "nextjs-blog",
-   "description": "Tutorial NextJS",
-   "url": "https://github.com/afiqiqmal/nextjs-blog",
-   "homepage": "nextjs-blog-afiqiqmal.vercel.app",
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2022-03-01T02:34:09Z",
+   "pushedAt": "2015-12-08T08:37:44Z",
    "archived": false,
    "language": "JavaScript",
-   "color": null,
-   "languages": []
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     4567863,
+     "#f1e05a"
+    ],
+    [
+     "PHP",
+     2861771,
+     "#4F5D95"
+    ],
+    [
+     "CSS",
+     852158,
+     "#663399"
+    ],
+    [
+     "HTML",
+     142882,
+     "#e34c26"
+    ],
+    [
+     "Shell",
+     4442,
+     "#89e051"
+    ],
+    [
+     "ApacheConf",
+     867,
+     "#d12127"
+    ]
+   ]
   },
   {
-   "name": "Laravel-Base-Project",
-   "description": "Just a base laravel with ready made method function include. ",
-   "url": "https://github.com/afiqiqmal/Laravel-Base-Project",
+   "name": "Change-background-color-dynamically",
+   "description": "Change HTML Random Color Dynamically",
+   "url": "https://github.com/afiqiqmal/Change-background-color-dynamically",
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2018-02-10T10:26:20Z",
+   "pushedAt": "2015-12-02T11:29:43Z",
    "archived": false,
-   "language": "PHP",
-   "color": null,
-   "languages": []
+   "language": "HTML",
+   "color": "#e34c26",
+   "languages": [
+    [
+     "HTML",
+     387,
+     "#e34c26"
+    ]
+   ]
   },
   {
-   "name": "nadi-atlas",
-   "description": "Interactive intelligence dashboard for Malaysia's 1,099 NADI digital community centres \u2014 search, filter, map & analytics.",
-   "url": "https://github.com/afiqiqmal/nadi-atlas",
-   "homepage": "https://nadi-skmm-afiqiqmals-projects.vercel.app",
+   "name": "Detect-IE-PHP-and-JS",
+   "description": null,
+   "url": "https://github.com/afiqiqmal/Detect-IE-PHP-and-JS",
+   "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2026-06-12T04:39:01Z",
+   "pushedAt": "2015-12-02T11:22:45Z",
    "archived": false,
    "language": "JavaScript",
-   "color": null,
-   "languages": []
-  },
-  {
-   "name": "onewaysms",
-   "description": "OneWaySMS notification channel for Laravel",
-   "url": "https://github.com/afiqiqmal/onewaysms",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-08-14T04:52:57Z",
-   "archived": false,
-   "language": "PHP",
-   "color": null,
-   "languages": []
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     794,
+     "#f1e05a"
+    ],
+    [
+     "PHP",
+     360,
+     "#4F5D95"
+    ]
+   ]
   },
   {
    "name": "Random-String-PHP",
@@ -682,6 +2739,25 @@
    "pushedAt": "2015-12-02T11:11:39Z",
    "archived": false,
    "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     322,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "Thumbprint-test",
+   "description": null,
+   "url": "https://github.com/afiqiqmal/Thumbprint-test",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2015-11-13T11:27:22Z",
+   "archived": false,
+   "language": null,
    "color": null,
    "languages": []
   }
@@ -689,25 +2765,25 @@
  "posts": [
   {
    "title": "How I Install FFmpeg on Laravel Cloud",
-   "url": "https://hafiq.dev/blog/how-i-install-ffmpeg-on-laravel-cloud-bc9ab27d1d95",
+   "url": "https://medium.com/@hafiqiqmal93/how-i-install-ffmpeg-on-laravel-cloud-bc9ab27d1d95",
    "date": "2026-11-29",
    "tags": []
   },
   {
    "title": "100 System Design Terms You Should Be Able to Explain in an Interview",
-   "url": "https://hafiq.dev/blog/100-system-design-terms-you-should-be-able-to-explain-in-an-interview-9467067985a8",
+   "url": "https://medium.com/@hafiqiqmal93/100-system-design-terms-you-should-be-able-to-explain-in-an-interview-9467067985a8",
    "date": "2026-11-19",
    "tags": []
   },
   {
    "title": "When AI Writes Code, What Keeps Developers Employed?",
-   "url": "https://hafiq.dev/blog/when-ai-writes-code-what-keeps-developers-employed-e7a167401e3b",
+   "url": "https://medium.com/@hafiqiqmal93/when-ai-writes-code-what-keeps-developers-employed-e7a167401e3b",
    "date": "2026-11-18",
    "tags": []
   },
   {
-   "title": "You Don\u2019t Need to Know a Programming Language. Prove Me Wrong.",
-   "url": "https://hafiq.dev/blog/you-dont-need-to-know-a-programming-language-prove-me-wrong-f03f4c835a5b",
+   "title": "You Don’t Need to Know a Programming Language. Prove Me Wrong.",
+   "url": "https://medium.com/@hafiqiqmal93/you-dont-need-to-know-a-programming-language-prove-me-wrong-f03f4c835a5b",
    "date": "2026-11-17",
    "tags": []
   }
