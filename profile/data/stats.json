@@ -1,11 +1,11 @@
 {
  "source": "github",
- "generatedAt": "2026-12-24T02:48:17.190Z",
+ "generatedAt": "2026-12-25T02:40:02.227Z",
  "login": "afiqiqmal",
  "createdAt": "2014-10-07T13:10:45Z",
  "followers": 114,
  "mergedPRs": 33,
- "repoCount": 56,
+ "repoCount": 57,
  "years": [
   {
    "year": 2014,
@@ -105,18 +105,14 @@
   },
   {
    "year": 2026,
-   "total": 11258,
-   "commits": 11230,
+   "total": 11448,
+   "commits": 11419,
    "prs": 5,
    "reviews": 0,
    "issues": 2
   }
  ],
  "days": [
-  [
-   "2025-12-24",
-   0
-  ],
   [
    "2025-12-25",
    0
@@ -1575,10 +1571,109 @@
   ],
   [
    "2026-12-24",
-   290
+   401
+  ],
+  [
+   "2026-12-25",
+   79
   ]
  ],
  "repos": [
+  {
+   "name": "tender-price",
+   "description": "Price tenders and quotations in Malaysia with Claude, ChatGPT or other AI tools. Plain words, no IT knowledge needed.",
+   "url": "https://github.com/afiqiqmal/tender-price",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-24T17:20:33Z",
+   "archived": false,
+   "language": "Python",
+   "color": "#3572A5",
+   "languages": [
+    [
+     "Python",
+     98520,
+     "#3572A5"
+    ]
+   ]
+  },
+  {
+   "name": "country-holiday-rs",
+   "description": "Rust port of afiqiqmal/country-holiday: public holidays for any country on officeholidays.com",
+   "url": "https://github.com/afiqiqmal/country-holiday-rs",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-24T17:20:19Z",
+   "archived": false,
+   "language": "Rust",
+   "color": "#dea584",
+   "languages": [
+    [
+     "Rust",
+     31197,
+     "#dea584"
+    ]
+   ]
+  },
+  {
+   "name": "malaysia-holiday-rs",
+   "description": "Rust port of afiqiqmal/MalaysiaHoliday: Malaysian public and school holidays",
+   "url": "https://github.com/afiqiqmal/malaysia-holiday-rs",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-24T17:20:18Z",
+   "archived": false,
+   "language": "Rust",
+   "color": "#dea584",
+   "languages": [
+    [
+     "Rust",
+     47557,
+     "#dea584"
+    ]
+   ]
+  },
+  {
+   "name": "country-holiday",
+   "description": "A PHP package to retrieve holiday dates for various countries.",
+   "url": "https://github.com/afiqiqmal/country-holiday",
+   "homepage": null,
+   "stars": 1,
+   "forks": 0,
+   "pushedAt": "2026-12-24T17:14:40Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     33654,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "MalaysiaHoliday",
+   "description": "Get list of holiday in Malaysia's Calendar",
+   "url": "https://github.com/afiqiqmal/MalaysiaHoliday",
+   "homepage": null,
+   "stars": 33,
+   "forks": 8,
+   "pushedAt": "2026-12-24T17:14:40Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     35881,
+     "#4F5D95"
+    ]
+   ]
+  },
   {
    "name": "afiqiqmal",
    "description": null,
@@ -1586,7 +1681,7 @@
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2026-12-23T02:39:28Z",
+   "pushedAt": "2026-12-24T02:48:27Z",
    "archived": false,
    "language": "JavaScript",
    "color": "#f1e05a",
@@ -1718,44 +1813,6 @@
    ]
   },
   {
-   "name": "malaysia-holiday-rs",
-   "description": "Rust port of afiqiqmal/MalaysiaHoliday: Malaysian public and school holidays",
-   "url": "https://github.com/afiqiqmal/malaysia-holiday-rs",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-09T02:25:00Z",
-   "archived": false,
-   "language": "Rust",
-   "color": "#dea584",
-   "languages": [
-    [
-     "Rust",
-     46161,
-     "#dea584"
-    ]
-   ]
-  },
-  {
-   "name": "country-holiday-rs",
-   "description": "Rust port of afiqiqmal/country-holiday: public holidays for any country on officeholidays.com",
-   "url": "https://github.com/afiqiqmal/country-holiday-rs",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-09T02:24:57Z",
-   "archived": false,
-   "language": "Rust",
-   "color": "#dea584",
-   "languages": [
-    [
-     "Rust",
-     29825,
-     "#dea584"
-    ]
-   ]
-  },
-  {
    "name": "gsc-mcp",
    "description": "MCP server for Google Search Console",
    "url": "https://github.com/afiqiqmal/gsc-mcp",
@@ -1776,44 +1833,6 @@
      "JavaScript",
      24551,
      "#f1e05a"
-    ]
-   ]
-  },
-  {
-   "name": "MalaysiaHoliday",
-   "description": "Get list of holiday in Malaysia's Calendar",
-   "url": "https://github.com/afiqiqmal/MalaysiaHoliday",
-   "homepage": null,
-   "stars": 33,
-   "forks": 8,
-   "pushedAt": "2026-12-04T06:39:56Z",
-   "archived": false,
-   "language": "PHP",
-   "color": "#4F5D95",
-   "languages": [
-    [
-     "PHP",
-     35881,
-     "#4F5D95"
-    ]
-   ]
-  },
-  {
-   "name": "country-holiday",
-   "description": "A PHP package to retrieve holiday dates for various countries.",
-   "url": "https://github.com/afiqiqmal/country-holiday",
-   "homepage": null,
-   "stars": 1,
-   "forks": 0,
-   "pushedAt": "2026-12-04T06:39:54Z",
-   "archived": false,
-   "language": "PHP",
-   "color": "#4F5D95",
-   "languages": [
-    [
-     "PHP",
-     33654,
-     "#4F5D95"
     ]
    ]
   },
