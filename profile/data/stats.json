@@ -1,10 +1,10 @@
 {
  "source": "github",
- "generatedAt": "2026-12-26T02:27:52.323Z",
+ "generatedAt": "2026-12-27T01:43:20.972Z",
  "login": "afiqiqmal",
  "createdAt": "2014-10-07T13:10:45Z",
  "followers": 114,
- "mergedPRs": 33,
+ "mergedPRs": 34,
  "repoCount": 57,
  "years": [
   {
@@ -105,22 +105,14 @@
   },
   {
    "year": 2026,
-   "total": 11701,
-   "commits": 11672,
-   "prs": 5,
+   "total": 12088,
+   "commits": 12057,
+   "prs": 6,
    "reviews": 0,
    "issues": 2
   }
  ],
  "days": [
-  [
-   "2025-12-26",
-   0
-  ],
-  [
-   "2025-12-27",
-   0
-  ],
   [
    "2025-12-28",
    0
@@ -1571,14 +1563,37 @@
   ],
   [
    "2026-12-25",
-   262
+   292
   ],
   [
    "2026-12-26",
-   71
+   398
+  ],
+  [
+   "2026-12-27",
+   30
   ]
  ],
  "repos": [
+  {
+   "name": "afiqiqmal",
+   "description": null,
+   "url": "https://github.com/afiqiqmal/afiqiqmal",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-26T02:28:01Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     52159,
+     "#f1e05a"
+    ]
+   ]
+  },
   {
    "name": "tender-price",
    "description": "Price tenders and quotations in Malaysia with Claude, ChatGPT or other AI tools. Plain words, no IT knowledge needed.",
@@ -1595,25 +1610,6 @@
      "Python",
      99446,
      "#3572A5"
-    ]
-   ]
-  },
-  {
-   "name": "afiqiqmal",
-   "description": null,
-   "url": "https://github.com/afiqiqmal/afiqiqmal",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-25T02:40:12Z",
-   "archived": false,
-   "language": "JavaScript",
-   "color": "#f1e05a",
-   "languages": [
-    [
-     "JavaScript",
-     52159,
-     "#f1e05a"
     ]
    ]
   },
