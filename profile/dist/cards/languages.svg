@@ -8,13 +8,13 @@
 <text x="860" y="104" class="D" font-size="44" fill="#C5FF41" letter-spacing="-1" text-anchor="end">55%</text>
 <rect x="40" y="130" width="820" height="22" rx="11" fill="#FFFFFF" fill-opacity=".15"/>
 <g clip-path="url(#bar1)">
-<rect x="40" y="130" width="450.7" height="22" fill="#f1e05a"/>
-<rect x="490.2" y="130" width="130.9" height="22" fill="#4F5D95"/>
-<rect x="620.5" y="130" width="104.1" height="22" fill="#e34c26"/>
-<rect x="724.2" y="130" width="43.6" height="22" fill="#e16737"/>
-<rect x="767.2" y="130" width="31.9" height="22" fill="#663399"/>
-<rect x="798.7" y="130" width="19.7" height="22" fill="#b07219"/>
-<rect x="817.8" y="130" width="42.7" height="22" fill="#8B8B94"/>
+<rect x="40" y="130" width="450.4" height="22" fill="#f1e05a"/>
+<rect x="489.9" y="130" width="130.8" height="22" fill="#4F5D95"/>
+<rect x="620.1" y="130" width="104" height="22" fill="#e34c26"/>
+<rect x="723.7" y="130" width="43.5" height="22" fill="#e16737"/>
+<rect x="766.7" y="130" width="31.9" height="22" fill="#663399"/>
+<rect x="798.1" y="130" width="19.6" height="22" fill="#b07219"/>
+<rect x="817.3" y="130" width="43.2" height="22" fill="#8B8B94"/>
 </g>
 <circle cx="46" cy="187" r="6" fill="#f1e05a" stroke="#FFFFFF" stroke-opacity=".5"/>
 <text x="58" y="192" class="S" font-size="13" fill="#F5F5F0">JavaScript 55%</text>
