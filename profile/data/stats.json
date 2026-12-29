@@ -1,10 +1,10 @@
 {
  "source": "github",
- "generatedAt": "2026-12-28T02:14:39.298Z",
+ "generatedAt": "2026-12-29T04:17:11.133Z",
  "login": "afiqiqmal",
  "createdAt": "2014-10-07T13:10:45Z",
  "followers": 114,
- "mergedPRs": 34,
+ "mergedPRs": 35,
  "repoCount": 57,
  "years": [
   {
@@ -105,18 +105,14 @@
   },
   {
    "year": 2026,
-   "total": 12172,
-   "commits": 12140,
-   "prs": 7,
+   "total": 12338,
+   "commits": 12305,
+   "prs": 8,
    "reviews": 0,
    "issues": 2
   }
  ],
  "days": [
-  [
-   "2025-12-28",
-   0
-  ],
   [
    "2025-12-29",
    0
@@ -1551,19 +1547,19 @@
   ],
   [
    "2026-12-22",
-   34
+   67
   ],
   [
    "2026-12-23",
-   242
+   284
   ],
   [
    "2026-12-24",
-   400
+   419
   ],
   [
    "2026-12-25",
-   292
+   297
   ],
   [
    "2026-12-26",
@@ -1571,14 +1567,213 @@
   ],
   [
    "2026-12-27",
-   110
+   115
   ],
   [
    "2026-12-28",
-   4
+   48
+  ],
+  [
+   "2026-12-29",
+   18
   ]
  ],
  "repos": [
+  {
+   "name": "name-based-username-generator",
+   "description": "Generate usernames from real names in any culture and script: Malay, Chinese, Korean, Japanese, Vietnamese, Arabic, Indian, Cyrillic, Greek and more.",
+   "url": "https://github.com/afiqiqmal/name-based-username-generator",
+   "homepage": null,
+   "stars": 1,
+   "forks": 0,
+   "pushedAt": "2026-12-28T17:37:18Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     208453,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "name-based-username-generator-rs",
+   "description": "Generate usernames from real names in any culture and script. Rust port of afiqiqmal/name-based-username-generator: Malay, Chinese, Korean, Japanese, Vietnamese, Arabic, Indian, Cyrillic, Greek and more.",
+   "url": "https://github.com/afiqiqmal/name-based-username-generator-rs",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-28T17:17:54Z",
+   "archived": false,
+   "language": "Rust",
+   "color": "#dea584",
+   "languages": [
+    [
+     "Rust",
+     168796,
+     "#dea584"
+    ],
+    [
+     "PHP",
+     3287,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "MalaysiaHoliday",
+   "description": "Get list of holiday in Malaysia's Calendar",
+   "url": "https://github.com/afiqiqmal/MalaysiaHoliday",
+   "homepage": null,
+   "stars": 33,
+   "forks": 8,
+   "pushedAt": "2026-12-28T16:38:46Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     39285,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "sentry-pii-redactor",
+   "description": "Removes personal data and secrets from what PHP sends to Sentry: emails, phone and MyKad numbers, cards, tokens, passwords and SQL values",
+   "url": "https://github.com/afiqiqmal/sentry-pii-redactor",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-28T16:16:38Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     43154,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "malaysia-statutory-files",
+   "description": "Writes the monthly files a Malaysian employer uploads: EPF Form A, PERKESO (SOCSO, EIS, SKBBK), LHDN PCB/CP39 and Bank Muamalat payroll",
+   "url": "https://github.com/afiqiqmal/malaysia-statutory-files",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-28T16:15:41Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     44026,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "malaysia-statutory",
+   "description": "Malaysian payroll contributions in PHP: EPF, SOCSO, EIS, HRD levy and PCB/MTD, from the official rate tables",
+   "url": "https://github.com/afiqiqmal/malaysia-statutory",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-28T16:15:41Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     39468,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "malaysia-holiday-rs",
+   "description": "Rust port of afiqiqmal/MalaysiaHoliday: Malaysian public and school holidays",
+   "url": "https://github.com/afiqiqmal/malaysia-holiday-rs",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-28T16:15:40Z",
+   "archived": false,
+   "language": "Rust",
+   "color": "#dea584",
+   "languages": [
+    [
+     "Rust",
+     49327,
+     "#dea584"
+    ]
+   ]
+  },
+  {
+   "name": "country-holiday",
+   "description": "A PHP package to retrieve holiday dates for various countries.",
+   "url": "https://github.com/afiqiqmal/country-holiday",
+   "homepage": null,
+   "stars": 1,
+   "forks": 0,
+   "pushedAt": "2026-12-28T16:15:40Z",
+   "archived": false,
+   "language": "PHP",
+   "color": "#4F5D95",
+   "languages": [
+    [
+     "PHP",
+     34154,
+     "#4F5D95"
+    ]
+   ]
+  },
+  {
+   "name": "country-holiday-rs",
+   "description": "Rust port of afiqiqmal/country-holiday: public holidays for any country on officeholidays.com",
+   "url": "https://github.com/afiqiqmal/country-holiday-rs",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-28T16:13:45Z",
+   "archived": false,
+   "language": "Rust",
+   "color": "#dea584",
+   "languages": [
+    [
+     "Rust",
+     31197,
+     "#dea584"
+    ]
+   ]
+  },
+  {
+   "name": "afiqiqmal",
+   "description": null,
+   "url": "https://github.com/afiqiqmal/afiqiqmal",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-28T02:14:49Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     52159,
+     "#f1e05a"
+    ]
+   ]
+  },
   {
    "name": "tender-price",
    "description": "Price tenders and quotations in Malaysia with Claude, ChatGPT or other AI tools. Plain words, no IT knowledge needed.",
@@ -1599,120 +1794,6 @@
    ]
   },
   {
-   "name": "afiqiqmal",
-   "description": null,
-   "url": "https://github.com/afiqiqmal/afiqiqmal",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-27T01:43:31Z",
-   "archived": false,
-   "language": "JavaScript",
-   "color": "#f1e05a",
-   "languages": [
-    [
-     "JavaScript",
-     52159,
-     "#f1e05a"
-    ]
-   ]
-  },
-  {
-   "name": "country-holiday-rs",
-   "description": "Rust port of afiqiqmal/country-holiday: public holidays for any country on officeholidays.com",
-   "url": "https://github.com/afiqiqmal/country-holiday-rs",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-24T17:20:19Z",
-   "archived": false,
-   "language": "Rust",
-   "color": "#dea584",
-   "languages": [
-    [
-     "Rust",
-     31197,
-     "#dea584"
-    ]
-   ]
-  },
-  {
-   "name": "malaysia-holiday-rs",
-   "description": "Rust port of afiqiqmal/MalaysiaHoliday: Malaysian public and school holidays",
-   "url": "https://github.com/afiqiqmal/malaysia-holiday-rs",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-24T17:20:18Z",
-   "archived": false,
-   "language": "Rust",
-   "color": "#dea584",
-   "languages": [
-    [
-     "Rust",
-     47557,
-     "#dea584"
-    ]
-   ]
-  },
-  {
-   "name": "country-holiday",
-   "description": "A PHP package to retrieve holiday dates for various countries.",
-   "url": "https://github.com/afiqiqmal/country-holiday",
-   "homepage": null,
-   "stars": 1,
-   "forks": 0,
-   "pushedAt": "2026-12-24T17:14:40Z",
-   "archived": false,
-   "language": "PHP",
-   "color": "#4F5D95",
-   "languages": [
-    [
-     "PHP",
-     33654,
-     "#4F5D95"
-    ]
-   ]
-  },
-  {
-   "name": "MalaysiaHoliday",
-   "description": "Get list of holiday in Malaysia's Calendar",
-   "url": "https://github.com/afiqiqmal/MalaysiaHoliday",
-   "homepage": null,
-   "stars": 33,
-   "forks": 8,
-   "pushedAt": "2026-12-24T17:14:40Z",
-   "archived": false,
-   "language": "PHP",
-   "color": "#4F5D95",
-   "languages": [
-    [
-     "PHP",
-     35881,
-     "#4F5D95"
-    ]
-   ]
-  },
-  {
-   "name": "malaysia-statutory-files",
-   "description": "Writes the monthly files a Malaysian employer uploads: EPF Form A, PERKESO (SOCSO, EIS, SKBBK), LHDN PCB/CP39 and Bank Muamalat payroll",
-   "url": "https://github.com/afiqiqmal/malaysia-statutory-files",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-21T02:29:32Z",
-   "archived": false,
-   "language": "PHP",
-   "color": "#4F5D95",
-   "languages": [
-    [
-     "PHP",
-     41203,
-     "#4F5D95"
-    ]
-   ]
-  },
-  {
    "name": "laravel-signed-failed-jobs",
    "description": "Signs Laravel's failed jobs, so a payload planted or changed in the failed_jobs table is never unserialized by queue:retry",
    "url": "https://github.com/afiqiqmal/laravel-signed-failed-jobs",
@@ -1727,87 +1808,6 @@
     [
      "PHP",
      26090,
-     "#4F5D95"
-    ]
-   ]
-  },
-  {
-   "name": "sentry-pii-redactor",
-   "description": "Removes personal data and secrets from what PHP sends to Sentry: emails, phone and MyKad numbers, cards, tokens, passwords and SQL values",
-   "url": "https://github.com/afiqiqmal/sentry-pii-redactor",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-21T01:48:07Z",
-   "archived": false,
-   "language": "PHP",
-   "color": "#4F5D95",
-   "languages": [
-    [
-     "PHP",
-     34949,
-     "#4F5D95"
-    ]
-   ]
-  },
-  {
-   "name": "malaysia-statutory",
-   "description": "Malaysian payroll contributions in PHP: EPF, SOCSO, EIS, HRD levy and PCB/MTD, from the official rate tables",
-   "url": "https://github.com/afiqiqmal/malaysia-statutory",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-21T01:28:06Z",
-   "archived": false,
-   "language": "PHP",
-   "color": "#4F5D95",
-   "languages": [
-    [
-     "PHP",
-     38886,
-     "#4F5D95"
-    ]
-   ]
-  },
-  {
-   "name": "name-based-username-generator-rs",
-   "description": "Generate usernames from real names in any culture and script. Rust port of afiqiqmal/name-based-username-generator: Malay, Chinese, Korean, Japanese, Vietnamese, Arabic, Indian, Cyrillic, Greek and more.",
-   "url": "https://github.com/afiqiqmal/name-based-username-generator-rs",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-14T23:40:23Z",
-   "archived": false,
-   "language": "Rust",
-   "color": "#dea584",
-   "languages": [
-    [
-     "Rust",
-     163192,
-     "#dea584"
-    ],
-    [
-     "PHP",
-     3287,
-     "#4F5D95"
-    ]
-   ]
-  },
-  {
-   "name": "name-based-username-generator",
-   "description": "Generate usernames from real names in any culture and script: Malay, Chinese, Korean, Japanese, Vietnamese, Arabic, Indian, Cyrillic, Greek and more.",
-   "url": "https://github.com/afiqiqmal/name-based-username-generator",
-   "homepage": null,
-   "stars": 1,
-   "forks": 0,
-   "pushedAt": "2026-12-14T23:40:14Z",
-   "archived": false,
-   "language": "PHP",
-   "color": "#4F5D95",
-   "languages": [
-    [
-     "PHP",
-     203424,
      "#4F5D95"
     ]
    ]
