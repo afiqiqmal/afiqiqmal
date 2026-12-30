@@ -1,11 +1,11 @@
 {
  "source": "github",
- "generatedAt": "2026-12-29T04:17:11.133Z",
+ "generatedAt": "2026-12-30T02:50:47.050Z",
  "login": "afiqiqmal",
  "createdAt": "2014-10-07T13:10:45Z",
- "followers": 114,
- "mergedPRs": 35,
- "repoCount": 57,
+ "followers": 115,
+ "mergedPRs": 40,
+ "repoCount": 64,
  "years": [
   {
    "year": 2014,
@@ -105,18 +105,14 @@
   },
   {
    "year": 2026,
-   "total": 12338,
-   "commits": 12305,
-   "prs": 8,
+   "total": 12523,
+   "commits": 12479,
+   "prs": 12,
    "reviews": 0,
    "issues": 2
   }
  ],
  "days": [
-  [
-   "2025-12-29",
-   0
-  ],
   [
    "2025-12-30",
    0
@@ -1575,10 +1571,166 @@
   ],
   [
    "2026-12-29",
-   18
+   171
+  ],
+  [
+   "2026-12-30",
+   32
   ]
  ],
  "repos": [
+  {
+   "name": "crewdeck-theme-tapir",
+   "description": "A Crew theme for Crewdeck: a Malayan tapir who does everything with its nose, with striped calves as subagents.",
+   "url": "https://github.com/afiqiqmal/crewdeck-theme-tapir",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-29T15:12:10Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     79817,
+     "#f1e05a"
+    ]
+   ]
+  },
+  {
+   "name": "crewdeck-theme-octopus",
+   "description": "A Crew theme for Crewdeck: an octopus sailor who does four jobs at once, with little squids as subagents.",
+   "url": "https://github.com/afiqiqmal/crewdeck-theme-octopus",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-29T15:12:10Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     80381,
+     "#f1e05a"
+    ]
+   ]
+  },
+  {
+   "name": "crewdeck-theme-cicak",
+   "description": "A Crew theme for Crewdeck: a house gecko who sticks to the glass and drops its tail when it is scared, with baby geckos as subagents.",
+   "url": "https://github.com/afiqiqmal/crewdeck-theme-cicak",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-29T15:12:10Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     79683,
+     "#f1e05a"
+    ]
+   ]
+  },
+  {
+   "name": "crewdeck-theme-durian",
+   "description": "A Crew theme for Crewdeck: a spiky durian that everyone smells before they see it, with mangosteens as subagents.",
+   "url": "https://github.com/afiqiqmal/crewdeck-theme-durian",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-29T15:12:09Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     80103,
+     "#f1e05a"
+    ]
+   ]
+  },
+  {
+   "name": "crewdeck-theme-teh-tarik",
+   "description": "A Crew theme for Crewdeck: a frothy glass of pulled tea that pulls its own tea, with small cups of kopi as subagents.",
+   "url": "https://github.com/afiqiqmal/crewdeck-theme-teh-tarik",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-29T15:12:08Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     80490,
+     "#f1e05a"
+    ]
+   ]
+  },
+  {
+   "name": "crewdeck-theme-little-ghost",
+   "description": "A Crew theme for Crewdeck: a small ghost who would rather help than haunt, with will-o'-the-wisps as subagents.",
+   "url": "https://github.com/afiqiqmal/crewdeck-theme-little-ghost",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-29T15:12:08Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     78220,
+     "#f1e05a"
+    ]
+   ]
+  },
+  {
+   "name": "crewdeck-theme-mushroom",
+   "description": "A Crew theme for Crewdeck: a red mushroom with a loose hat, with small ones as subagents.",
+   "url": "https://github.com/afiqiqmal/crewdeck-theme-mushroom",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-29T11:51:18Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     64167,
+     "#f1e05a"
+    ]
+   ]
+  },
+  {
+   "name": "afiqiqmal",
+   "description": null,
+   "url": "https://github.com/afiqiqmal/afiqiqmal",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-29T04:17:19Z",
+   "archived": false,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "languages": [
+    [
+     "JavaScript",
+     52159,
+     "#f1e05a"
+    ]
+   ]
+  },
   {
    "name": "name-based-username-generator",
    "description": "Generate usernames from real names in any culture and script: Malay, Chinese, Korean, Japanese, Vietnamese, Arabic, Indian, Cyrillic, Greek and more.",
@@ -1752,25 +1904,6 @@
      "Rust",
      31197,
      "#dea584"
-    ]
-   ]
-  },
-  {
-   "name": "afiqiqmal",
-   "description": null,
-   "url": "https://github.com/afiqiqmal/afiqiqmal",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-28T02:14:49Z",
-   "archived": false,
-   "language": "JavaScript",
-   "color": "#f1e05a",
-   "languages": [
-    [
-     "JavaScript",
-     52159,
-     "#f1e05a"
     ]
    ]
   },
