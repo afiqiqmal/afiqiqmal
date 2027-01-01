@@ -4,7 +4,7 @@
 <defs><clipPath id="clip1"><rect x="6" y="6" width="438" height="508" rx="28"/></clipPath></defs>
 <g clip-path="url(#clip1)"><rect x="6" y="6" width="438" height="508" fill="#F5F5F0"/>
 <text x="34" y="52" class="M" font-size="11" fill="#7A7060" letter-spacing="1.4">EXPERIENCE</text>
-<text x="30" y="124" class="D" font-size="72" fill="#151312" letter-spacing="-3">10</text>
+<text x="30" y="124" class="D" font-size="72" fill="#151312" letter-spacing="-3">11</text>
 <text x="134.8" y="100" class="D" font-size="24" fill="#151312">years</text>
 <text x="134.8" y="124" class="S" font-size="15" fill="#7A7060">shipping software</text>
 <line x1="44" y1="174" x2="44" y2="438" stroke="#E0E0D0" stroke-width="2"/>
